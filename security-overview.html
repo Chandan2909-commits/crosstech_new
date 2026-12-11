@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Security Overview — CrossTech Solutions</title>
+  <meta name="description" content="Detailed security architecture, TLS 1.3 encryption, multi-tenant RBAC, AI privacy safeguards, and DPDP Act 2023 compliance.">
+  <meta name="theme-color" content="#FFFFFF">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/images/favicon-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="shortcut icon" href="favicon.ico">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- Unified Persistent Header (Consistent with Home Page) -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="index.html#home" class="nuvue-logo-title" aria-label="CrossTech Solutions Home">
+        <img src="./assets/images/logo_crosstech_mark.png" alt="CrossTech" class="header-brand-mark">
+        <span>CROSSTECH</span>
+      </a>
+
+      <nav class="nuvue-nav-capsule" role="navigation" aria-label="Main Navigation">
+        <a href="index.html#bifurcation" class="nuvue-nav-item">MIND MAP</a>
+        <a href="index.html#know-us" class="nuvue-nav-item">KNOW US</a>
+        <a href="index.html#applications-showcase" class="nuvue-nav-item">UPLY</a>
+        <a href="index.html#conscious-showcase" class="nuvue-nav-item">CONSCIOUS</a>
+        <a href="index.html#purpose" class="nuvue-nav-item">PURPOSE</a>
+        <a href="index.html#insights" class="nuvue-nav-item">INSIGHTS</a>
+        <a href="index.html#start-today" class="nuvue-nav-item">START TODAY</a>
+        <a href="index.html#contact" class="nuvue-nav-item">CONTACT</a>
+      </nav>
+
+      <button type="button" class="mobile-menu-btn" aria-label="Toggle Navigation Menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M3 12h18M3 6h18M3 18h18" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="mainContent">
+
+    <section class="hero-section subpage-hero" aria-labelledby="subpageHeroTitle">
+      <div class="hero-top-spacer" aria-hidden="true"></div>
+      <div class="hero-ambient-mesh" aria-hidden="true">
+        <div class="ambient-leak-orb orb-epicenter"></div>
+        <div class="ambient-leak-orb orb-blue-stream-left"></div>
+        <div class="ambient-leak-orb orb-peach-stream-left"></div>
+        <div class="ambient-leak-orb orb-blue-canopy"></div>
+        <div class="ambient-leak-orb orb-peach-drift-bottom"></div>
+        <div class="ambient-leak-orb orb-lavender-aura"></div>
+        <div class="ambient-leak-orb orb-apricot-glow"></div>
+        <div class="ambient-leak-orb orb-cyan-mist"></div>
+      </div>
+
+      <div class="subpage-hero-inner">
+        <div class="subpage-hero-content">
+          <span class="subpage-hero-kicker">Resources &bull; Security Overview</span>
+          <h1 id="subpageHeroTitle" class="subpage-hero-title">Security Built Into <span class="serif-flourish">Every Layer.</span></h1>
+          <p class="subpage-hero-lead">Security and user privacy are foundational engineering constraints across CrossTech Solutions—protecting enterprise records in Uply and intimate personal reflections in Conscious Living.</p>
+          <div class="subpage-hero-meta"><span class="subpage-meta-pill">TLS 1.3 &amp; HSTS</span><span class="subpage-meta-pill">Multi-Tenant RBAC</span><span class="subpage-meta-pill">Zero AI Model Training</span><span class="subpage-meta-pill">Asia-South1 Residency</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="subpage-body-section">
+      <div class="container doc-page-wrapper">
+        <article class="doc-card">
+          <a href="index.html" class="doc-back-btn">&larr; Back to CrossTech Solutions</a>
+
+          <div class="doc-header">
+            <h2>CrossTech Solutions Security Architecture Overview</h2>
+            <div class="doc-meta">
+              <span class="doc-badge">Security Specification</span>
+              <span>Revision: 2026.2</span><span>Compliance: DPDP Act 2023 &amp; IT Act 2000</span><span>Contact: security@crosstechsolutions.in</span>
+            </div>
+          </div>
+
+          <nav class="doc-toc" aria-label="Document Sections">
+            <span class="doc-toc-label">On This Page</span>
+            <a href="#sec-transport">1. Transport & Encryption</a><a href="#sec-tenants">2. Multi-Tenant SaaS Isolation</a><a href="#sec-localfirst">3. Local-First Privacy</a><a href="#sec-ai">4. Ephemeral AI Safeguards</a><a href="#sec-infra">5. Infrastructure & Resilience</a><a href="#sec-incident">6. Incident Response</a>
+          </nav>
+
+          <div class="doc-content">
+
+            <div class="doc-callout">
+              <p><strong>Zero-Trust Posture:</strong> No client record, employee payslip, WhatsApp lead thread, or private journal entry is ever exposed across tenant boundaries or sold to external data brokers.</p>
+            </div>
+
+            <h3 id="sec-transport">1. Transport Security &amp; Encryption at Rest</h3>
+            <div class="doc-topic-item">
+              <p><strong>Data in Transit:</strong> Every web application, API gateway, authentication endpoint, and synchronization channel across CrossTech Solutions enforces HTTPS with <strong>TLS 1.3</strong> encryption and strict certificate validation.</p>
+            </div>
+            <div class="doc-topic-item">
+              <p><strong>Data at Rest:</strong> Cloud database clusters, object storage buckets (such as payslip PDFs, site milestone photos, and profile assets), and automated snapshots are encrypted at rest using AES-256 standards.</p>
+            </div>
+
+            <h3 id="sec-tenants">2. Enterprise SaaS Isolation &amp; Role-Based Access Control (Uply)</h3>
+            <p>Business products—including <strong>UplyHRMS</strong>, <strong>UplyPOS</strong>, <strong>UplyCRM</strong>, <strong>UplyConnect</strong>, <strong>UplyConstruct</strong>, and <strong>UplyTeams</strong>—handle sensitive payroll, point-of-sale, customer phone, and financial ledger records. We protect them through:</p>
+            <ul>
+              <li><strong>Logical Tenant Segregation:</strong> Every query and mutation is strictly scoped to the authenticated organization identifier and verified server-side.</li>
+              <li><strong>Granular RBAC Policies:</strong> Department leads, store cashiers, site engineers, and HR administrators receive only the minimum permissions required for their role.</li>
+              <li><strong>Auditability:</strong> Sensitive actions—such as payroll disbursement, contractor ledger updates, and role changes—maintain timestamped audit trails.</li>
+            </ul>
+
+            <h3 id="sec-localfirst">3. Local-First Sanctuary Architecture (Conscious Living)</h3>
+            <div class="doc-topic-item pink">
+              <p><strong>Device-First Storage:</strong> In <strong>Mind Space</strong> and <strong>HoneyTrack</strong>, journal entries, mood logs, and habit streaks reside in browser <code>LocalStorage</code> / <code>IndexedDB</code> or encrypted local device storage by default.</p>
+            </div>
+            <div class="doc-topic-item pink">
+              <p><strong>Opt-In Cloud Sync &amp; Instant Purge:</strong> Users choose whether to enable cloud backup via authenticated Firebase rules enforcing per-user isolation, and can permanently wipe local and cloud records on demand.</p>
+            </div>
+
+            <h3 id="sec-ai">4. Artificial Intelligence (AI) Processing Safeguards</h3>
+            <p>Where products incorporate AI capabilities (such as reflection synthesis in Mind Space/HoneyTrack or automated lead moderation in UplyConnect), inputs are transmitted over TLS 1.3 for ephemeral inference under strict <strong>non-training contractual guarantees</strong>—customer data is never retained to train public foundation models.</p>
+
+            <h3 id="sec-infra">5. Infrastructure Hardening &amp; Backup Lifecycle</h3>
+            <p>Production infrastructure follows least-privilege IAM, mandatory multi-factor authentication (MFA) for engineering access, automated dependency scanning, and regional cloud hosting (including <strong>India / Asia-South1</strong> primary data centers). Deleted account backups expire automatically within 30 days.</p>
+
+            <h3 id="sec-incident">6. Security Verification &amp; Vulnerability Reporting</h3>
+            <p>We encourage responsible security research and provide a direct encrypted disclosure path. See our <a href="responsible-disclosure.html"><strong>Responsible Disclosure Guidelines</strong></a> for submission procedures and safe-harbor commitments.</p>
+
+            <div class="doc-contact-box">
+              <h4>Security &amp; Enterprise Assurance Contacts</h4>
+              <div class="doc-contact-grid">
+                <div class="doc-contact-item">
+                  <strong>Security Engineering</strong>
+                  <a href="mailto:security@crosstechsolutions.in">security@crosstechsolutions.in</a>
+                </div>
+                <div class="doc-contact-item">
+                  <strong>Data Privacy Officer</strong>
+                  <a href="mailto:privacy@crosstechsolutions.in">privacy@crosstechsolutions.in</a>
+                </div>
+                <div class="doc-contact-item">
+                  <strong>Disclosure Policy</strong>
+                  <a href="responsible-disclosure.html">Read Responsible Disclosure &rarr;</a>
+                </div>
+              </div>
+            </div>
+  
+          </div>
+        </article>
+
+        <div class="subpage-cta-banner">
+          <div>
+            <h3>Need an enterprise security assessment?</h3>
+            <p>Connect with our team for vendor security questionnaires or custom deployment reviews.</p>
+          </div>
+          <a href="index.html#contact" class="cta-btn-primary">
+            <span>Contact Security Team</span>
+            <span>&rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-top-grid">
+
+        <div class="footer-col footer-col-brand">
+          <div class="footer-brand-title">
+            <img src="./assets/images/logo_crosstech_mark.png" alt="CrossTech" class="footer-brand-mark">
+            <span>CrossTech Solutions</span>
+          </div>
+          <p class="footer-brand-copy">
+            Building useful technology across business operations and everyday intentional living.
+          </p>
+          <div class="footer-social-links">
+            <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-icon-btn" aria-label="LinkedIn">
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+              </svg>
+            </a>
+            <a href="https://x.com" target="_blank" rel="noopener" class="social-icon-btn" aria-label="Twitter/X">
+              <svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+              </svg>
+            </a>
+            <a href="https://github.com" target="_blank" rel="noopener" class="social-icon-btn" aria-label="GitHub">
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-col-title">Uply</div>
+          <ul class="footer-links-list">
+            <li><a href="https://empos1.vercel.app/index.html" target="_blank" rel="noopener">UplyHRMS ↗</a></li>
+            <li><a href="https://cros-three.vercel.app/" target="_blank" rel="noopener">UplyPOS ↗</a></li>
+            <li><a href="https://uplycrmapp.crosstechsolutions.in/" target="_blank" rel="noopener">UplyCRM ↗</a></li>
+            <li><a href="index.html#showcase-uplyconnect">UplyConnect</a></li>
+            <li><a href="https://constructionos-xi.vercel.app/signup" target="_blank" rel="noopener">UplyConstruct ↗</a></li>
+            <li><a href="https://collaboration-os.vercel.app/" target="_blank" rel="noopener">UplyTeams ↗</a></li>
+            <li><a href="index.html#contact">Synergy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-col-title">Conscious Living</div>
+          <ul class="footer-links-list">
+            <li><a href="https://mindspace.crosstechsolutions.in/" target="_blank" rel="noopener">Mind Space ↗</a></li>
+            <li><a href="https://honeytrack.crosstechsolutions.in/" target="_blank" rel="noopener">HoneyTrack ↗</a></li>
+            <li><a href="index.html#contact">Mivo</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-col-title">Company</div>
+          <ul class="footer-links-list">
+            <li><a href="index.html#bifurcation">Our Businesses</a></li>
+            <li><a href="index.html#purpose">Our Vision</a></li>
+            <li><a href="index.html#purpose">Core Approach</a></li>
+            <li><a href="index.html#contact">Careers</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-col-title">Resources</div>
+          <ul class="footer-links-list">
+            <li><a href="articles-insights.html">Articles &amp; Insights</a></li>
+            <li><a href="ecosystem-overview.html">Ecosystem Overview</a></li>
+            <li><a href="security-overview.html">Security Overview</a></li>
+            <li><a href="responsible-disclosure.html">Responsible Disclosure</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-col-title">Legal &amp; Trust</div>
+          <ul class="footer-links-list">
+            <li><a href="privacy-policy.html">Privacy Policy (DPDP 2023)</a></li>
+            <li><a href="terms-of-service.html">Terms of Service</a></li>
+            <li><a href="cookie-policy.html">Cookie Policy</a></li>
+            <li><a href="wellness-disclaimer.html">Wellness Disclaimer</a></li>
+            <li><a href="security-disclosure.html">Security &amp; Disclosure</a></li>
+            <li><a href="accessibility.html">Accessibility (WCAG 2.2)</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom-bar">
+        <div class="footer-legal-note">
+          <strong>Privacy &amp; Regulatory Notice:</strong> CrossTech Solutions is an Indian enterprise umbrella brand.
+          Digital operations and data stewardship comply with the Digital Personal Data Protection Act (DPDP), 2023.
+          Conscious Living products provide self-reflection &amp; habit tracking tools and do not substitute for medical
+          therapy or diagnosis.
+        </div>
+        <div class="footer-copyright">
+          &copy; 2026 CrossTech Solutions. All rights reserved.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+
+</html>

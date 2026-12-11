@@ -6,44 +6,46 @@
 // Master Products Repository from brain.md
 const PRODUCTS_DATA = [
   {
-    id: 'employeeos',
-    name: 'EmployeeOS',
+    id: 'uplyhrms',
+    name: 'UplyHRMS',
+    logo: './assets/images/logos/uplyhrms-logo.jpg',
     branch: 'applications',
-    branchName: 'CrossTech Applications',
+    branchName: 'Uply',
     branchColor: 'blue',
-    tagline: 'Workforce & employee operations platform for the connected workplace.',
-    oneLiner: 'Brings core employee workflows, lifecycle management, and operations into one connected system.',
+    tagline: 'Human Resource Management System for unified workforce, attendance, and payroll operations.',
+    oneLiner: 'Brings recruitment, biometric attendance, leave approvals, and payroll into one connected HR system.',
     problem: 'Modern organizations struggle with fragmented HR systems, disjointed attendance tracking, separate payroll spreadsheets, and clumsy employee self-service tools.',
-    solution: 'EmployeeOS unifies the entire employee lifecycle—from onboarding and attendance to claims, payroll, and employee self-service—in a single, modern interface.',
+    solution: 'UplyHRMS unifies the entire employee lifecycle—from onboarding and attendance to claims, payroll, and employee self-service—in a single, modern interface.',
     capabilities: ['Employee Lifecycle', 'Attendance & Leave', 'Payroll & Payslips', 'Claims & Expenses', 'Self-Service Portal', 'AI HR Assistant'],
     status: 'Live Production',
     isLive: true,
     url: 'https://empos1.vercel.app/index.html',
-    badge: 'Enterprise Platform'
+    badge: 'HRMS Platform'
   },
   {
-    id: 'cros',
-    name: 'CROS',
+    id: 'uplypos',
+    name: 'UplyPOS',
+    logo: './assets/images/logos/uplypos-logo.jpg',
     branch: 'applications',
-    branchName: 'CrossTech Applications',
+    branchName: 'Uply',
     branchColor: 'blue',
-    tagline: 'CrossTech Retail Operating System for unified retail management.',
-    oneLiner: 'A purpose-built retail operating system to coordinate day-to-day point of sale, inventory, and operations.',
+    tagline: 'Point of Sale & Store Logistics System for unified retail management.',
+    oneLiner: 'A purpose-built retail point-of-sale system to coordinate billing, live inventory, and multi-outlet operations.',
     problem: 'Retailers face stock discrepancies, checkout friction, disconnected offline/online catalog records, and limited multi-outlet visibility.',
-    solution: 'CROS consolidates multi-register POS, real-time inventory management, sales logs, and store performance metrics into an intuitive command hub.',
+    solution: 'UplyPOS consolidates multi-register point of sale, real-time inventory management, sales logs, and store performance metrics into an intuitive command hub.',
     capabilities: ['Retail POS', 'Live Inventory Tracking', 'Multi-Outlet Sync', 'Sales Reporting', 'Staff Permissions', 'Catalog Control'],
     status: 'Live',
     isLive: true,
     url: 'https://cros-three.vercel.app/',
-    badge: 'Retail OS'
+    badge: 'Retail POS'
   },
   {
     id: 'uplycrm',
     name: 'UplyCRM',
     branch: 'applications',
-    branchName: 'CrossTech Applications',
+    branchName: 'Uply',
     branchColor: 'blue',
-    tagline: 'Customer relationship management engineered for pipeline clarity.',
+    tagline: 'Customer Relationship Management engineered for clear sales pipelines and deal tracking.',
     oneLiner: 'Organize customer relationships, track qualified leads, and accelerate sales pipeline deal cycles.',
     problem: 'Sales teams lose critical deals due to unorganized customer notes, neglected follow-ups, and cumbersome CRM software designed for giant conglomerates.',
     solution: 'UplyCRM delivers a fast, focused sales pipeline and contact manager that keeps client history clear, action items prioritized, and team collaboration effortless.',
@@ -54,42 +56,60 @@ const PRODUCTS_DATA = [
     badge: 'CRM Platform'
   },
   {
-    id: 'buildledger',
-    name: 'BuildLedger',
+    id: 'uplyconnect',
+    name: 'UplyConnect',
     branch: 'applications',
-    branchName: 'CrossTech Applications',
+    branchName: 'Uply',
     branchColor: 'blue',
-    tagline: 'Construction operations workspace for project management & site ledgers.',
-    oneLiner: 'Empowers construction teams to track job sites, work orders, ledgers, and contractor access in one place.',
+    tagline: 'Complete outreach & customer management suite with integrated WhatsApp bot moderation and digital marketing funnels.',
+    oneLiner: 'Full digital marketing funnel with a WhatsApp-native interface, automated bot moderation, and lead-to-customer conversion.',
+    problem: 'Business owners juggle disconnected ad campaigns, manual WhatsApp follow-ups, and cold outreach tools—losing high-intent leads before they ever convert into paying customers.',
+    solution: 'UplyConnect gives owners an end-to-end outreach and customer management suite featuring a familiar WhatsApp look and feel where an intelligent bot interacts, moderates conversations, and guides leads across the entire digital marketing funnel until they become legitimate customers.',
+    capabilities: ['WhatsApp-Native UI', 'Automated Bot Moderation', 'Digital Marketing Funnel', 'Owner Outreach Campaigns', 'Lead Management', 'Customer Conversion'],
+    status: 'New Release',
+    isLive: false,
+    url: '#contact',
+    badge: 'Outreach & Funnel Suite'
+  },
+  {
+    id: 'uplyconstruct',
+    name: 'UplyConstruct',
+    logo: './assets/images/logos/uplyconstruct-logo.jpg',
+    branch: 'applications',
+    branchName: 'Uply',
+    branchColor: 'blue',
+    tagline: 'Construction Operations & Site Ledger workspace for contractors, materials, and project tracking.',
+    oneLiner: 'Empowers construction teams to track job sites, work orders, financial ledgers, and contractor access in one place.',
     problem: 'Construction and site operations run into budget overruns, delayed paperwork, untracked on-site changes, and fragmented contractor communications.',
-    solution: 'BuildLedger provides an organized operations workspace where site logs, expenses, material ledgers, and project phases are kept synchronized and verifiable.',
+    solution: 'UplyConstruct provides an organized operations workspace where site logs, expenses, material ledgers, and project phases are kept synchronized and verifiable.',
     capabilities: ['Site Project Tracking', 'Financial Ledgers', 'Team & Contractor Access', 'Work Orders', 'Document Storage', 'Site Progress Logs'],
     status: 'Live',
     isLive: true,
     url: 'https://constructionos-xi.vercel.app/signup',
-    badge: 'Site Operations'
+    badge: 'Construction Ops'
   },
   {
-    id: 'collaborationos',
-    name: 'CollaborationOS',
+    id: 'uplyteams',
+    name: 'UplyTeams',
+    logo: './assets/images/logos/uplyteams-logo.jpg',
     branch: 'applications',
-    branchName: 'CrossTech Applications',
+    branchName: 'Uply',
     branchColor: 'blue',
-    tagline: 'Organizational workspace for departments, teams, and Kanban workflows.',
+    tagline: 'Team Collaboration & Organizational OS for departments, permissions, and Kanban project boards.',
     oneLiner: 'Helps companies structure teams, manage departmental deliverables, and collaborate with role-based clarity.',
     problem: 'Cross-functional initiatives fail when departments operate in silos with disconnected task trackers, confusing permissions, and chaotic updates.',
-    solution: 'CollaborationOS structures organizations into clear departments, teams, and shared Kanban boards with strict role-based controls and transparent milestones.',
+    solution: 'UplyTeams structures organizations into clear departments, teams, and shared Kanban boards with strict role-based controls and transparent milestones.',
     capabilities: ['Organization Hierarchy', 'Department Channels', 'Kanban Board Engine', 'Role-Based Access', 'Shared Workspaces', 'Activity Feeds'],
     status: 'Live',
     isLive: true,
     url: 'https://collaboration-os.vercel.app/',
-    badge: 'Team OS'
+    badge: 'Team Collaboration'
   },
   {
     id: 'synergy',
     name: 'Synergy',
     branch: 'applications',
-    branchName: 'CrossTech Applications',
+    branchName: 'Uply',
     branchColor: 'blue',
     tagline: 'Cross-system operational synergy and enterprise workflow connectivity.',
     oneLiner: 'Enterprise connectivity suite designed to bridge distinct operational tools into harmonized workflows.',
@@ -104,6 +124,7 @@ const PRODUCTS_DATA = [
   {
     id: 'mindspace',
     name: 'Mind Space',
+    icon: './assets/images/logos/mindspace-logo.png',
     branch: 'conscious',
     branchName: 'Conscious Living',
     branchColor: 'pink',
@@ -120,6 +141,7 @@ const PRODUCTS_DATA = [
   {
     id: 'honeytrack',
     name: 'HoneyTrack',
+    icon: './assets/images/logos/honeytrack-logo.png',
     branch: 'conscious',
     branchName: 'Conscious Living',
     branchColor: 'pink',
@@ -169,7 +191,6 @@ function initNavigation() {
   const header = document.querySelector('.site-header');
   const mobileToggle = document.querySelector('.mobile-menu-btn');
   const navCapsule = document.querySelector('.nuvue-nav-capsule');
-  const tracker = document.querySelector('.vertical-index-tracker');
   const darkSection = document.getElementById('purpose');
   const footer = document.querySelector('.site-footer');
 
@@ -179,13 +200,6 @@ function initNavigation() {
       if (header) header.classList.add('scrolled');
     } else {
       if (header) header.classList.remove('scrolled');
-    }
-
-    // Right-edge index tracker shows once past hero
-    if (window.scrollY > window.innerHeight * 0.4) {
-      if (tracker) tracker.classList.add('visible');
-    } else {
-      if (tracker) tracker.classList.remove('visible');
     }
 
     // Header adapts color when over dark sections (#purpose or footer)
@@ -219,110 +233,298 @@ function initNavigation() {
   onScroll();
 
   if (mobileToggle && navCapsule) {
-    mobileToggle.addEventListener('click', () => {
+    const hamburgerSvg = `
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M3 12h18M3 6h18M3 18h18" />
+      </svg>`;
+    const closeSvg = `
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+        <path d="M18 6L6 18M6 6l12 12" />
+      </svg>`;
+
+    const setMenuOpen = (open) => {
+      navCapsule.classList.toggle('mobile-expanded', open);
+      mobileToggle.setAttribute('aria-expanded', String(open));
+      mobileToggle.innerHTML = open ? closeSvg : hamburgerSvg;
+    };
+
+    mobileToggle.setAttribute('aria-expanded', 'false');
+
+    mobileToggle.addEventListener('click', (e) => {
+      e.stopPropagation();
       const isVisible = navCapsule.classList.contains('mobile-expanded');
-      if (isVisible) {
-        navCapsule.classList.remove('mobile-expanded');
-      } else {
-        navCapsule.classList.add('mobile-expanded');
+      setMenuOpen(!isVisible);
+    });
+
+    // Close menu when clicking any navigation link
+    navCapsule.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => setMenuOpen(false));
+    });
+
+    // Close menu when clicking outside or pressing Escape
+    document.addEventListener('click', (e) => {
+      if (navCapsule.classList.contains('mobile-expanded') &&
+          !navCapsule.contains(e.target) &&
+          !mobileToggle.contains(e.target)) {
+        setMenuOpen(false);
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && navCapsule.classList.contains('mobile-expanded')) {
+        setMenuOpen(false);
       }
     });
   }
 }
 
 /* ==========================================================================
-   Interactive Business Bifurcation Flowchart (brain.md Sec 3 & 6)
+   Dual Radial Mind Maps (MindMeister Style + Spring & Path Tracer Animations)
    ========================================================================== */
-function initFlowchart() {
-  const filterBtns = document.querySelectorAll('.flow-control-btn');
-  const appBranchCard = document.querySelector('.branch-header-card.blue-branch');
-  const consciousBranchCard = document.querySelector('.branch-header-card.pink-branch');
-  const appNest = document.querySelector('.blue-branch-nest');
-  const consciousNest = document.querySelector('.pink-branch-nest');
-  const lineToApp = document.querySelector('.line-to-app');
-  const lineToConscious = document.querySelector('.line-to-conscious');
-
-  // Render product chips dynamically into the flowchart nests
-  if (appNest && consciousNest) {
-    const appProducts = PRODUCTS_DATA.filter(p => p.branch === 'applications');
-    const consciousProducts = PRODUCTS_DATA.filter(p => p.branch === 'conscious');
-
-    appNest.innerHTML = appProducts.map(prod => `
-      <div class="product-node-chip" data-product-id="${prod.id}">
-        <div class="chip-header">
-          <span class="chip-name">${prod.name}</span>
-        </div>
-        <p class="chip-one-liner">${prod.oneLiner}</p>
-        <div class="chip-footer-link">
-          <span>Inspect Architecture</span>
-          <span>&rarr;</span>
-        </div>
-      </div>
-    `).join('');
-
-    consciousNest.innerHTML = consciousProducts.map(prod => `
-      <div class="product-node-chip" data-product-id="${prod.id}">
-        <div class="chip-header">
-          <span class="chip-name">${prod.name}</span>
-        </div>
-        <p class="chip-one-liner">${prod.oneLiner}</p>
-        <div class="chip-footer-link">
-          <span>Inspect Sanctuary</span>
-          <span>&rarr;</span>
-        </div>
-      </div>
-    `).join('');
-
-    // Attach click listeners to chips
-    document.querySelectorAll('.product-node-chip').forEach(chip => {
-      chip.addEventListener('click', (e) => {
-        const prodId = chip.getAttribute('data-product-id');
-        openProductModal(prodId);
-      });
-    });
+const MINDMAP_CONFIGS = {
+  mindmapUply: {
+    id: 'uply',
+    theme: 'blue',
+    rootLabel: 'Uply',
+    width: 1200,
+    height: 620,
+    root: { x: 600, y: 310 },
+    nodes: [
+      { id: 'uplyhrms', side: 'left', px: 365, py: 112, jx: 235, ex: 195, tx: 22, caps: ['Payroll & Payslips', 'Biometric Attendance', 'Employee Lifecycle'] },
+      { id: 'uplypos', side: 'left', px: 340, py: 310, jx: 210, ex: 170, tx: 22, caps: ['High-Speed Billing', 'Live Inventory', 'Multi-Outlet Sync'] },
+      { id: 'uplycrm', side: 'left', px: 365, py: 508, jx: 235, ex: 195, tx: 22, caps: ['Visual Pipelines', 'Deal Forecasting', 'Client Timelines'] },
+      { id: 'uplyconnect', side: 'right', px: 835, py: 85, jx: 965, ex: 1005, tx: 1178, caps: ['WhatsApp-Native UI', 'Bot Moderation', 'Marketing Funnel'] },
+      { id: 'uplyconstruct', side: 'right', px: 855, py: 235, jx: 985, ex: 1025, tx: 1178, caps: ['Contractor Ledgers', 'Site Progress Logs', 'Material Tracking'] },
+      { id: 'uplyteams', side: 'right', px: 855, py: 385, jx: 985, ex: 1025, tx: 1178, caps: ['Kanban Sprints', 'Department Trees', 'Role Permissions'] },
+      { id: 'synergy', side: 'right', px: 835, py: 535, jx: 965, ex: 1005, tx: 1178, caps: ['Workflow Routing', 'Data Harmonization', 'Cross-App Sync'] }
+    ]
+  },
+  mindmapConscious: {
+    id: 'conscious',
+    theme: 'pink',
+    rootLabel: 'Conscious Living',
+    width: 1200,
+    height: 400,
+    root: { x: 600, y: 200 },
+    nodes: [
+      { id: 'mindspace', side: 'left', px: 350, py: 200, jx: 220, ex: 180, tx: 22, caps: ['Whisper Dictation', 'Local-First AES', 'Mood Synthesis'] },
+      { id: 'honeytrack', side: 'right', px: 850, py: 112, jx: 980, ex: 1020, tx: 1178, caps: ['Streak Freezes', '365-Day Visual Grid', 'AI Reflection Letters'] },
+      { id: 'mivo', side: 'right', px: 850, py: 288, jx: 980, ex: 1020, tx: 1178, caps: ['Mindful Routines', 'Digital Pause Cues', 'Sensory Calm'] }
+    ]
   }
+};
 
-  // Branch filter toggle interaction
-  filterBtns.forEach(btn => {
-    btn.addEventListener('click', () => {
-      filterBtns.forEach(b => b.classList.remove('active', 'blue-active', 'pink-active'));
-      const mode = btn.getAttribute('data-branch-filter');
+function initFlowchart() {
+  Object.entries(MINDMAP_CONFIGS).forEach(([containerId, cfg]) => {
+    renderRadialMindMap(containerId, cfg);
+  });
 
-      if (mode === 'all') {
-        btn.classList.add('active');
-        if (appBranchCard) { appBranchCard.style.opacity = '1'; appBranchCard.classList.remove('focused'); }
-        if (consciousBranchCard) { consciousBranchCard.style.opacity = '1'; consciousBranchCard.classList.remove('focused'); }
-        if (appNest) appNest.style.opacity = '1';
-        if (consciousNest) consciousNest.style.opacity = '1';
-        if (lineToApp) lineToApp.setAttribute('class', 'tree-line-path active-blue');
-        if (lineToConscious) lineToConscious.setAttribute('class', 'tree-line-path active-pink');
-      } else if (mode === 'applications') {
-        btn.classList.add('active', 'blue-active');
-        if (appBranchCard) { appBranchCard.style.opacity = '1'; appBranchCard.classList.add('focused'); }
-        if (consciousBranchCard) { consciousBranchCard.style.opacity = '0.35'; consciousBranchCard.classList.remove('focused'); }
-        if (appNest) appNest.style.opacity = '1';
-        if (consciousNest) consciousNest.style.opacity = '0.35';
-        if (lineToApp) lineToApp.setAttribute('class', 'tree-line-path active-blue');
-        if (lineToConscious) lineToConscious.setAttribute('class', 'tree-line-path');
-      } else if (mode === 'conscious') {
-        btn.classList.add('active', 'pink-active');
-        if (appBranchCard) { appBranchCard.style.opacity = '0.35'; appBranchCard.classList.remove('focused'); }
-        if (consciousBranchCard) { consciousBranchCard.style.opacity = '1'; consciousBranchCard.classList.add('focused'); }
-        if (appNest) appNest.style.opacity = '0.35';
-        if (consciousNest) consciousNest.style.opacity = '1';
-        if (lineToApp) lineToApp.setAttribute('class', 'tree-line-path');
-        if (lineToConscious) lineToConscious.setAttribute('class', 'tree-line-path active-pink');
-      }
+  // Scroll-triggered entrance animation (resets past <5% visibility, replays on every scroll-in)
+  const stages = document.querySelectorAll('.radial-mindmap-stage');
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting && entry.intersectionRatio >= 0.16) {
+          if (!entry.target.classList.contains('is-animated')) {
+            playMindMapAnimation(entry.target, true);
+          }
+        } else if (!entry.isIntersecting || entry.intersectionRatio < 0.05) {
+          entry.target.classList.remove('is-animated');
+        }
+      });
+    }, { threshold: [0, 0.05, 0.16] });
+    stages.forEach(stage => observer.observe(stage));
+  } else {
+    stages.forEach(stage => playMindMapAnimation(stage));
+  }
+}
+
+function renderRadialMindMap(containerId, cfg) {
+  const container = document.getElementById(containerId);
+  if (!container) return;
+
+  const { width, height, root, nodes, theme, rootLabel } = cfg;
+  const subOffsets = [-34, 0, 34];
+
+  let svgPaths = '';
+  let svgTracers = '';
+  let svgSubPaths = '';
+  let svgJunctions = '';
+  let nodesHtml = '';
+  let capsHtml = '';
+  let mobileItemsHtml = '';
+
+  nodes.forEach((node, idx) => {
+    const prod = PRODUCTS_DATA.find(p => p.id === node.id);
+    if (!prod) return;
+
+    const dir = node.side === 'left' ? -1 : 1;
+    const pathId = `${containerId}-branch-${node.id}`;
+    const delayPrimary = 140 + idx * 85;
+    const delayNode = 340 + idx * 85;
+    const delaySub = 500 + idx * 85;
+
+    // Smooth MindMeister S-curve from root center to pill center, plus stem to junction dot
+    const c1x = root.x + dir * 105;
+    const c2x = node.px - dir * 105;
+    const dMain = `M ${root.x},${root.y} C ${c1x},${root.y} ${c2x},${node.py} ${node.px},${node.py}`;
+    const dStemToDot = `M ${node.px},${node.py} L ${node.jx},${node.py}`;
+
+    svgPaths += `
+      <path id="${pathId}" d="${dMain}" class="mm-branch-path" data-node="${node.id}" style="--mm-delay:${delayPrimary}ms" />
+      <path d="${dStemToDot}" class="mm-stem-to-dot" data-node="${node.id}" style="--mm-delay:${delayNode + 100}ms" />
+    `;
+
+    // Dual-layer Path Tracer: glowing dashed shimmer + SVG animateMotion orb tracing the exact curve
+    const tracerDur = (2.6 + (idx % 3) * 0.45).toFixed(2);
+    const tracerBegin = ((idx * 0.45) % 2.4).toFixed(2);
+    svgTracers += `
+      <path d="${dMain}" class="mm-path-tracer-glow" data-node="${node.id}" />
+      <g class="mm-tracer-orb-group" data-node="${node.id}">
+        <circle r="7.5" class="mm-tracer-halo">
+          <animateMotion dur="${tracerDur}s" repeatCount="indefinite" begin="${tracerBegin}s" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines="0.42 0 0.58 1">
+            <mpath href="#${pathId}" />
+          </animateMotion>
+        </circle>
+        <circle r="3.6" class="mm-tracer-dot">
+          <animateMotion dur="${tracerDur}s" repeatCount="indefinite" begin="${tracerBegin}s" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines="0.42 0 0.58 1">
+            <mpath href="#${pathId}" />
+          </animateMotion>
+        </circle>
+      </g>
+    `;
+
+    // Junction dot
+    svgJunctions += `
+      <circle cx="${node.jx}" cy="${node.py}" r="5.5" class="mm-junction-dot" data-node="${node.id}" style="--mm-delay:${delaySub - 40}ms" />
+    `;
+
+    // Capability sub-branches (curved elbow + horizontal underline stem like MindMeister)
+    node.caps.forEach((cap, cIdx) => {
+      const sy = node.py + subOffsets[cIdx];
+      const sc1x = node.jx + dir * 22;
+      const sc2x = node.ex - dir * 24;
+      const dSub = `M ${node.jx},${node.py} C ${sc1x},${node.py} ${sc2x},${sy} ${node.ex},${sy} L ${node.tx},${sy}`;
+      svgSubPaths += `
+        <path d="${dSub}" class="mm-sub-path" data-node="${node.id}" style="--mm-delay:${delaySub + cIdx * 55}ms" />
+      `;
+
+      const labelLeftPct = node.side === 'left' ? (node.tx / width) * 100 : (node.ex / width) * 100;
+      const labelWidthPct = (Math.abs(node.tx - node.ex) / width) * 100;
+      const labelTopPct = ((sy - 4) / height) * 100;
+
+      capsHtml += `
+        <div class="mm-cap-label ${node.side === 'left' ? 'align-left' : 'align-right'}"
+             data-node="${node.id}"
+             style="left:${labelLeftPct.toFixed(2)}%; width:${labelWidthPct.toFixed(2)}%; top:${labelTopPct.toFixed(2)}%; --mm-delay:${delaySub + 140 + cIdx * 55}ms;">
+          ${cap}
+        </div>
+      `;
+    });
+
+    // Product Pill HTML
+    const pillLeftPct = ((node.px / width) * 100).toFixed(2);
+    const pillTopPct = ((node.py / height) * 100).toFixed(2);
+    const pillInner = prod.logo
+      ? `<img src="${prod.logo}" alt="${prod.name}" class="mm-pill-logo" loading="lazy">`
+      : prod.icon
+        ? `<span class="mm-pill-icon-lockup"><img src="${prod.icon}" alt="${prod.name}" class="mm-pill-icon" loading="lazy"><span class="mm-pill-name">${prod.name}</span></span>`
+        : `<span class="mm-pill-name">${prod.name}</span>`;
+
+    nodesHtml += `
+      <button type="button"
+              class="mm-product-pill ${prod.logo ? 'has-logo' : ''}"
+              data-node="${node.id}"
+              data-product-id="${prod.id}"
+              style="left:${pillLeftPct}%; top:${pillTopPct}%; --mm-delay:${delayNode}ms;"
+              aria-label="Inspect ${prod.name}">
+        ${pillInner}
+      </button>
+    `;
+
+    // Mobile responsive tree card
+    mobileItemsHtml += `
+      <div class="mm-mobile-branch-item" data-product-id="${prod.id}" style="--mm-delay:${idx * 70}ms;">
+        <div class="mm-mobile-node-head">
+          ${pillInner}
+          <span class="mm-mobile-arrow">&rarr;</span>
+        </div>
+        <div class="mm-mobile-caps">
+          ${node.caps.map(c => `<span class="mm-mobile-cap-tag">${c}</span>`).join('')}
+        </div>
+      </div>
+    `;
+  });
+
+  const rootLeftPct = ((root.x / width) * 100).toFixed(2);
+  const rootTopPct = ((root.y / height) * 100).toFixed(2);
+
+  container.innerHTML = `
+    <div class="radial-mindmap-desktop theme-${theme}" style="aspect-ratio: ${width} / ${height};">
+      <svg class="radial-mindmap-svg" viewBox="0 0 ${width} ${height}" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+        <g class="mm-layer-subpaths">${svgSubPaths}</g>
+        <g class="mm-layer-branches">${svgPaths}</g>
+        <g class="mm-layer-tracers">${svgTracers}</g>
+        <g class="mm-layer-junctions">${svgJunctions}</g>
+      </svg>
+
+      <div class="mm-root-pill theme-${theme}" style="left:${rootLeftPct}%; top:${rootTopPct}%;">
+        <span>${rootLabel}</span>
+      </div>
+
+      ${nodesHtml}
+      ${capsHtml}
+    </div>
+
+    <div class="radial-mindmap-mobile theme-${theme}">
+      <div class="mm-mobile-root">
+        <span class="mm-root-pill-inline theme-${theme}">${rootLabel}</span>
+      </div>
+      <div class="mm-mobile-branches-list">
+        ${mobileItemsHtml}
+      </div>
+    </div>
+  `;
+
+  // Measure exact SVG path lengths for crisp stroke-dashoffset path drawing
+  container.querySelectorAll('.mm-branch-path, .mm-stem-to-dot, .mm-sub-path').forEach(path => {
+    const len = Math.ceil(path.getTotalLength());
+    path.style.setProperty('--path-len', len);
+    path.style.strokeDasharray = len;
+    path.style.strokeDashoffset = len;
+  });
+
+  // Hover branch highlighting + click to inspect product modal
+  container.querySelectorAll('.mm-product-pill').forEach(pill => {
+    const nodeId = pill.getAttribute('data-node');
+    pill.addEventListener('mouseenter', () => {
+      container.querySelectorAll(`[data-node="${nodeId}"]`).forEach(el => el.classList.add('is-highlighted'));
+    });
+    pill.addEventListener('mouseleave', () => {
+      container.querySelectorAll(`[data-node="${nodeId}"]`).forEach(el => el.classList.remove('is-highlighted'));
+    });
+    pill.addEventListener('click', () => {
+      openProductModal(pill.getAttribute('data-product-id'));
     });
   });
 
-  // Hover highlighting on branch cards
-  if (appBranchCard && lineToApp) {
-    appBranchCard.addEventListener('mouseenter', () => lineToApp.setAttribute('class', 'tree-line-path active-blue'));
+  container.querySelectorAll('.mm-mobile-branch-item').forEach(item => {
+    item.addEventListener('click', () => {
+      openProductModal(item.getAttribute('data-product-id'));
+    });
+  });
+}
+
+function playMindMapAnimation(stage, reset = false) {
+  if (!stage) return;
+  if (reset) {
+    stage.classList.remove('is-animated');
+    // Force reflow so CSS transitions/keyframes replay cleanly
+    void stage.offsetWidth;
   }
-  if (consciousBranchCard && lineToConscious) {
-    consciousBranchCard.addEventListener('mouseenter', () => lineToConscious.setAttribute('class', 'tree-line-path active-pink'));
-  }
+  requestAnimationFrame(() => {
+    stage.classList.add('is-animated');
+  });
 }
 
 /* ==========================================================================
@@ -343,7 +545,7 @@ function initPortfolioGrid() {
       <article class="portfolio-card branch-${prod.branch}" data-product-id="${prod.id}">
         <div class="card-top-meta">
           <span class="card-branch-tag ${prod.branch === 'applications' ? 'tag-app' : 'tag-conscious'}">
-            ${prod.branch === 'applications' ? 'CrossTech Applications' : 'Conscious Living'}
+            ${prod.branch === 'applications' ? 'Uply' : 'Conscious Living'}
           </span>
         </div>
 
@@ -433,9 +635,11 @@ window.openProductModal = function(productId) {
       </span>
     </div>
 
-    <h2 style="font-size: clamp(2rem, 4vw, 2.8rem); line-height: 1.1; margin-bottom: 12px; text-transform: uppercase;">
-      ${prod.name}
-    </h2>
+    ${prod.logo
+      ? `<img src="${prod.logo}" alt="${prod.name} logo" class="modal-product-logo"><h2 id="modalProductTitle" class="sr-only">${prod.name}</h2>`
+      : prod.icon
+        ? `<div class="modal-product-icon-row"><img src="${prod.icon}" alt="${prod.name} logo" class="modal-product-icon"><h2 id="modalProductTitle" style="font-size: clamp(2rem, 4vw, 2.8rem); line-height: 1.1; margin: 0; text-transform: none;">${prod.name}</h2></div>`
+        : `<h2 id="modalProductTitle" style="font-size: clamp(2rem, 4vw, 2.8rem); line-height: 1.1; margin-bottom: 12px; text-transform: none;">${prod.name}</h2>`}
     <p style="font-size: 1.15rem; font-weight: 500; color: var(--text-black); margin-bottom: 28px;">
       ${prod.tagline}
     </p>
@@ -474,7 +678,7 @@ window.openProductModal = function(productId) {
 
     <div style="display: flex; align-items: center; justify-content: space-between; padding-top: 24px; border-top: 1px solid var(--border-light); flex-wrap: wrap; gap: 16px;">
       <div style="font-size: 0.82rem; color: var(--text-muted);">
-        Verified against CrossTech Master Specification (brain.md)
+        Uply &amp; Conscious Living Product Architecture
       </div>
       <div>
         ${prod.isLive ? `
@@ -583,7 +787,7 @@ function initSearchModal() {
         </div>
         <div style="display: flex; align-items: center; gap: 8px;">
           <span class="card-branch-tag ${prod.branch === 'applications' ? 'tag-app' : 'tag-conscious'}" style="font-size: 0.65rem; padding: 2px 8px;">
-            ${prod.branch === 'applications' ? 'Applications' : 'Conscious'}
+            ${prod.branch === 'applications' ? 'Uply' : 'Conscious'}
           </span>
           <span style="font-size: 0.8rem; color: var(--text-black);">&rarr;</span>
         </div>
@@ -649,64 +853,30 @@ function showToast(message) {
 }
 
 /* ==========================================================================
-   ScrollSpy & Right-Side Index Tracker (Martina Galleri Inspiration)
+   ScrollSpy for Header Navigation
    ========================================================================== */
 function initScrollSpy() {
-  const tracker = document.querySelector('.vertical-index-tracker');
-  const steps = document.querySelectorAll('.index-step');
   const navItems = document.querySelectorAll('.nuvue-nav-item');
   const sections = [
-    { id: 'home', step: 1, navHref: '#home' },
-    { id: 'applications-showcase', step: 2, navHref: '#applications-showcase' },
-    { id: 'conscious-showcase', step: 3, navHref: '#conscious-showcase' },
-    { id: 'purpose', step: 4, navHref: '#purpose' },
-    { id: 'insights', step: 5, navHref: '#insights' },
-    { id: 'bifurcation', step: 6, navHref: '#bifurcation' },
-    { id: 'contact', step: 7, navHref: '#contact' }
+    { id: 'home', navHref: '#home' },
+    { id: 'bifurcation', navHref: '#bifurcation' },
+    { id: 'know-us', navHref: '#know-us' },
+    { id: 'applications-showcase', navHref: '#applications-showcase' },
+    { id: 'conscious-showcase', navHref: '#conscious-showcase' },
+    { id: 'purpose', navHref: '#purpose' },
+    { id: 'insights', navHref: '#insights' },
+    { id: 'start-today', navHref: '#start-today' },
+    { id: 'contact', navHref: '#contact' }
   ];
 
   window.addEventListener('scroll', () => {
-    const scrollPos = window.scrollY + window.innerHeight / 3;
-
-    // Detect if we are over the dark section
-    const darkSection = document.getElementById('purpose');
-    const footer = document.querySelector('.site-footer');
-    let isOverDark = false;
-    const trackerMid = window.innerHeight / 2;
-
-    if (darkSection) {
-      const rect = darkSection.getBoundingClientRect();
-      if (rect.top <= trackerMid && rect.bottom >= trackerMid) {
-        isOverDark = true;
-      }
-    }
-
-    if (footer) {
-      const rect = footer.getBoundingClientRect();
-      if (rect.top <= trackerMid) {
-        isOverDark = true;
-      }
-    }
-
-    if (tracker) {
-      if (isOverDark) {
-        tracker.classList.add('on-dark');
-      } else {
-        tracker.classList.remove('on-dark');
-      }
-    }
-
-    // Update active index step and navbar item
+    // Update active navbar item
     sections.forEach(sec => {
       const el = document.getElementById(sec.id);
       if (el) {
         const top = el.offsetTop - 120;
         const bottom = top + el.offsetHeight;
         if (window.scrollY >= top && window.scrollY < bottom) {
-          steps.forEach(s => s.classList.remove('active'));
-          const currentStep = document.querySelector(`.index-step[data-step="${sec.step}"]`);
-          if (currentStep) currentStep.classList.add('active');
-
           navItems.forEach(item => {
             if (item.getAttribute('href') === sec.navHref) {
               item.classList.add('active');
@@ -718,16 +888,6 @@ function initScrollSpy() {
       }
     });
   }, { passive: true });
-
-  steps.forEach(step => {
-    step.addEventListener('click', () => {
-      const targetId = step.getAttribute('data-target-id');
-      const el = document.getElementById(targetId);
-      if (el) {
-        el.scrollIntoView({ behavior: 'smooth' });
-      }
-    });
-  });
 }
 
 /* ==========================================================================
@@ -739,13 +899,13 @@ const LEGAL_DOCS = {
     tag: 'Indian Regulatory Compliance &middot; Data Fiduciary Notice',
     content: `
       <p style="font-size: 0.95rem; line-height: 1.7; color: var(--text-secondary); margin-bottom: 16px;">
-        <strong>1. Entity & Scope:</strong> CrossTech Solutions operates as a parent entity and Data Fiduciary under the <em>Digital Personal Data Protection (DPDP) Act, 2023</em> of India. This policy governs how we collect, process, and safeguard personal and organizational data across CrossTech Applications and Conscious Living.
+        <strong>1. Entity & Scope:</strong> CrossTech Solutions operates as a parent entity and Data Fiduciary under the <em>Digital Personal Data Protection (DPDP) Act, 2023</em> of India. This policy governs how we collect, process, and safeguard personal and organizational data across Uply and Conscious Living.
       </p>
       <p style="font-size: 0.95rem; line-height: 1.7; color: var(--text-secondary); margin-bottom: 16px;">
         <strong>2. Local-First Privacy for Conscious Living:</strong> In products such as <strong>Mind Space</strong> and <strong>HoneyTrack</strong>, personal reflections, journal entries, and habit logs reside strictly in local-first storage on your device by default. Cloud synchronization is entirely opt-in and encrypted in transit. We never sell, rent, or trade your personal journal data to advertisers or third-party brokers.
       </p>
       <p style="font-size: 0.95rem; line-height: 1.7; color: var(--text-secondary); margin-bottom: 16px;">
-        <strong>3. Enterprise SaaS Boundaries:</strong> For CrossTech Applications (EmployeeOS, CROS, UplyCRM, BuildLedger, CollaborationOS), customer data is isolated in multi-tenant environments with strict role-based access control (RBAC), and processed exclusively for providing operational services.
+        <strong>3. Enterprise SaaS Boundaries:</strong> For Uply business software (UplyHRMS, UplyPOS, UplyCRM, UplyConnect, UplyConstruct, UplyTeams, Synergy), customer data is isolated in multi-tenant environments with strict role-based access control (RBAC), and processed exclusively for providing operational services.
       </p>
       <p style="font-size: 0.95rem; line-height: 1.7; color: var(--text-secondary); margin-bottom: 16px;">
         <strong>4. Data Principal Rights:</strong> Users and organizations maintain the right to access, rectify, and permanently erase their records. To exercise your rights, contact our Data Grievance Officer at <code>privacy@crosstechsolutions.in</code>.
@@ -760,7 +920,7 @@ const LEGAL_DOCS = {
         <strong>1. Acceptance of Terms:</strong> By accessing CrossTech Solutions or any of our branch applications, you agree to comply with and be bound by these Terms of Service.
       </p>
       <p style="font-size: 0.95rem; line-height: 1.7; color: var(--text-secondary); margin-bottom: 16px;">
-        <strong>2. Intellectual Property:</strong> All software code, UI designs, brand marks, and documentation under CrossTech Solutions, CrossTech Applications, and Conscious Living are the exclusive intellectual property of CrossTech Solutions.
+        <strong>2. Intellectual Property:</strong> All software code, UI designs, brand marks, and documentation under CrossTech Solutions, Uply, and Conscious Living are the exclusive intellectual property of CrossTech Solutions.
       </p>
       <p style="font-size: 0.95rem; line-height: 1.7; color: var(--text-secondary); margin-bottom: 16px;">
         <strong>3. Acceptable Use:</strong> Users agree not to misuse, probe, exploit, or reverse-engineer any product, or use our software to distribute malicious payloads or unlawful content.

@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsible Disclosure — CrossTech Solutions</title>
+  <meta name="description" content="Coordinated vulnerability disclosure policy, response SLAs, scope, and safe-harbor protections for security researchers.">
+  <meta name="theme-color" content="#FFFFFF">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/images/favicon-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="shortcut icon" href="favicon.ico">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- Unified Persistent Header (Consistent with Home Page) -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="index.html#home" class="nuvue-logo-title" aria-label="CrossTech Solutions Home">
+        <img src="./assets/images/logo_crosstech_mark.png" alt="CrossTech" class="header-brand-mark">
+        <span>CROSSTECH</span>
+      </a>
+
+      <nav class="nuvue-nav-capsule" role="navigation" aria-label="Main Navigation">
+        <a href="index.html#bifurcation" class="nuvue-nav-item">MIND MAP</a>
+        <a href="index.html#know-us" class="nuvue-nav-item">KNOW US</a>
+        <a href="index.html#applications-showcase" class="nuvue-nav-item">UPLY</a>
+        <a href="index.html#conscious-showcase" class="nuvue-nav-item">CONSCIOUS</a>
+        <a href="index.html#purpose" class="nuvue-nav-item">PURPOSE</a>
+        <a href="index.html#insights" class="nuvue-nav-item">INSIGHTS</a>
+        <a href="index.html#start-today" class="nuvue-nav-item">START TODAY</a>
+        <a href="index.html#contact" class="nuvue-nav-item">CONTACT</a>
+      </nav>
+
+      <button type="button" class="mobile-menu-btn" aria-label="Toggle Navigation Menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M3 12h18M3 6h18M3 18h18" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="mainContent">
+
+    <section class="hero-section subpage-hero" aria-labelledby="subpageHeroTitle">
+      <div class="hero-top-spacer" aria-hidden="true"></div>
+      <div class="hero-ambient-mesh" aria-hidden="true">
+        <div class="ambient-leak-orb orb-epicenter"></div>
+        <div class="ambient-leak-orb orb-blue-stream-left"></div>
+        <div class="ambient-leak-orb orb-peach-stream-left"></div>
+        <div class="ambient-leak-orb orb-blue-canopy"></div>
+        <div class="ambient-leak-orb orb-peach-drift-bottom"></div>
+        <div class="ambient-leak-orb orb-lavender-aura"></div>
+        <div class="ambient-leak-orb orb-apricot-glow"></div>
+        <div class="ambient-leak-orb orb-cyan-mist"></div>
+      </div>
+
+      <div class="subpage-hero-inner">
+        <div class="subpage-hero-content">
+          <span class="subpage-hero-kicker">Resources &bull; Responsible Disclosure</span>
+          <h1 id="subpageHeroTitle" class="subpage-hero-title">Coordinated Security <span class="serif-flourish">Disclosure.</span></h1>
+          <p class="subpage-hero-lead">CrossTech Solutions partners with independent security researchers to identify and resolve vulnerabilities swiftly across Uply applications, Conscious Living sanctuaries, and corporate infrastructure.</p>
+          <div class="subpage-hero-meta"><span class="subpage-meta-pill">Good-Faith Safe Harbor</span><span class="subpage-meta-pill">Coordinated Remediation</span><span class="subpage-meta-pill">Clear Scope</span><span class="subpage-meta-pill">security@crosstechsolutions.in</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="subpage-body-section">
+      <div class="container doc-page-wrapper">
+        <article class="doc-card">
+          <a href="index.html" class="doc-back-btn">&larr; Back to CrossTech Solutions</a>
+
+          <div class="doc-header">
+            <h2>Vulnerability Disclosure Policy & Guidelines</h2>
+            <div class="doc-meta">
+              <span class="doc-badge">Security Policy</span>
+              <span>Channel: security@crosstechsolutions.in</span><span>Acknowledgment Target: 48 Hours</span><span>Safe Harbor: Active</span>
+            </div>
+          </div>
+
+          <nav class="doc-toc" aria-label="Document Sections">
+            <span class="doc-toc-label">On This Page</span>
+            <a href="#sec-pledge">1. Safe Harbor Pledge</a><a href="#sec-howto">2. How to Submit</a><a href="#sec-sla">3. Triage & Response SLAs</a><a href="#sec-inscope">4. In-Scope Targets</a><a href="#sec-rules">5. Rules of Engagement</a>
+          </nav>
+
+          <div class="doc-content">
+
+            <div class="doc-callout">
+              <p><strong>Researcher Safe Harbor:</strong> If you conduct security testing in good faith in accordance with this policy, CrossTech Solutions will not initiate legal action against you, and will work collaboratively with you to validate and remediate any confirmed issue.</p>
+            </div>
+
+            <h3 id="sec-pledge">1. Our Commitment to the Security Community</h3>
+            <p>Independent researchers play an indispensable role in keeping cloud software trustworthy. We treat every submission with respect, evaluate technical severity objectively, and keep reporters informed through every phase from initial triage to production patch deployment.</p>
+
+            <h3 id="sec-howto">2. How to Submit a Vulnerability Report</h3>
+            <p>Please email your report to <code>security@crosstechsolutions.in</code> with the subject line <code>[Vulnerability Report] &lt;Product Name&gt;</code>. To help us reproduce and fix the issue quickly, include:</p>
+            <ul>
+              <li>The affected domain, endpoint, or application version (e.g., UplyHRMS, UplyPOS, UplyCRM, UplyConnect, UplyConstruct, UplyTeams, Mind Space, HoneyTrack, or <code>crosstechsolutions.in</code>).</li>
+              <li>Clear step-by-step reproduction instructions, HTTP requests/responses, or redacted proof-of-concept screenshots.</li>
+              <li>A brief assessment of realistic security impact and any suggested remediation notes.</li>
+            </ul>
+
+            <h3 id="sec-sla">3. Response &amp; Remediation Timeline</h3>
+            <div class="doc-table-wrap">
+              <table class="doc-table">
+                <thead>
+                  <tr>
+                    <th>Stage</th>
+                    <th>Target Window</th>
+                    <th>What You Can Expect</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Initial Acknowledgment</strong></td>
+                    <td>Within 48 hours</td>
+                    <td>Confirmation that our security team received your submission and assigned a tracking ID.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Severity Validation</strong></td>
+                    <td>Within 5 business days</td>
+                    <td>Reproducibility verification, CVSS/impact classification, and scope confirmation.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Patch &amp; Retest</strong></td>
+                    <td>7–30 days (by severity)</td>
+                    <td>Critical auth/tenant-isolation fixes prioritized immediately; confirmation requested once patched.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Public Disclosure</strong></td>
+                    <td>Mutually coordinated</td>
+                    <td>Agreed post-patch disclosure window once users and tenants are fully protected.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h3 id="sec-inscope">4. High-Value Vulnerability Categories</h3>
+            <div class="doc-topic-item">
+              <p><strong>Authentication &amp; Tenant Isolation:</strong> Broken access control (IDOR), cross-tenant data leakage between Uply organizations, privilege escalation, or session hijacking.</p>
+            </div>
+            <div class="doc-topic-item">
+              <p><strong>Injection &amp; Client Security:</strong> Stored or reflected XSS, SQL/NoSQL injection, SSRF, CSRF on state-changing routes, or exposed production secrets.</p>
+            </div>
+
+            <h3 id="sec-rules">5. Rules of Engagement &amp; Out-of-Scope Testing</h3>
+            <p>To protect real customers and live uptime, researchers must strictly adhere to the following boundaries:</p>
+            <ul>
+              <li>Test only against accounts you created yourself—never read, alter, or exfiltrate another organization's or user's private records.</li>
+              <li>Stop immediately and report if you accidentally encounter real user data during testing.</li>
+              <li><strong>Out of Scope:</strong> Denial-of-service (DoS/DDoS) floods, high-volume automated fuzzers that degrade production stability, phishing/social engineering of staff, physical attacks, and non-exploitable informational header flags without security impact.</li>
+            </ul>
+
+            <div class="doc-contact-box">
+              <h4>Security Reporting Channel</h4>
+              <div class="doc-contact-grid">
+                <div class="doc-contact-item">
+                  <strong>Direct Email</strong>
+                  <a href="mailto:security@crosstechsolutions.in">security@crosstechsolutions.in</a>
+                </div>
+                <div class="doc-contact-item">
+                  <strong>Security Architecture</strong>
+                  <a href="security-overview.html">Read Security Overview &rarr;</a>
+                </div>
+              </div>
+            </div>
+  
+          </div>
+        </article>
+
+        <div class="subpage-cta-banner">
+          <div>
+            <h3>Need to report a security finding?</h3>
+            <p>Email security@crosstechsolutions.in or submit an urgent inquiry through our contact portal.</p>
+          </div>
+          <a href="index.html#contact" class="cta-btn-primary">
+            <span>Contact Security Team</span>
+            <span>&rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-top-grid">
+
+        <div class="footer-col footer-col-brand">
+          <div class="footer-brand-title">
+            <img src="./assets/images/logo_crosstech_mark.png" alt="CrossTech" class="footer-brand-mark">
+            <span>CrossTech Solutions</span>
+          </div>
+          <p class="footer-brand-copy">
+            Building useful technology across business operations and everyday intentional living.
+          </p>
+          <div class="footer-social-links">
+            <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-icon-btn" aria-label="LinkedIn">
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+              </svg>
+            </a>
+            <a href="https://x.com" target="_blank" rel="noopener" class="social-icon-btn" aria-label="Twitter/X">
+              <svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+              </svg>
+            </a>
+            <a href="https://github.com" target="_blank" rel="noopener" class="social-icon-btn" aria-label="GitHub">
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-col-title">Uply</div>
+          <ul class="footer-links-list">
+            <li><a href="https://empos1.vercel.app/index.html" target="_blank" rel="noopener">UplyHRMS ↗</a></li>
+            <li><a href="https://cros-three.vercel.app/" target="_blank" rel="noopener">UplyPOS ↗</a></li>
+            <li><a href="https://uplycrmapp.crosstechsolutions.in/" target="_blank" rel="noopener">UplyCRM ↗</a></li>
+            <li><a href="index.html#showcase-uplyconnect">UplyConnect</a></li>
+            <li><a href="https://constructionos-xi.vercel.app/signup" target="_blank" rel="noopener">UplyConstruct ↗</a></li>
+            <li><a href="https://collaboration-os.vercel.app/" target="_blank" rel="noopener">UplyTeams ↗</a></li>
+            <li><a href="index.html#contact">Synergy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-col-title">Conscious Living</div>
+          <ul class="footer-links-list">
+            <li><a href="https://mindspace.crosstechsolutions.in/" target="_blank" rel="noopener">Mind Space ↗</a></li>
+            <li><a href="https://honeytrack.crosstechsolutions.in/" target="_blank" rel="noopener">HoneyTrack ↗</a></li>
+            <li><a href="index.html#contact">Mivo</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-col-title">Company</div>
+          <ul class="footer-links-list">
+            <li><a href="index.html#bifurcation">Our Businesses</a></li>
+            <li><a href="index.html#purpose">Our Vision</a></li>
+            <li><a href="index.html#purpose">Core Approach</a></li>
+            <li><a href="index.html#contact">Careers</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-col-title">Resources</div>
+          <ul class="footer-links-list">
+            <li><a href="articles-insights.html">Articles &amp; Insights</a></li>
+            <li><a href="ecosystem-overview.html">Ecosystem Overview</a></li>
+            <li><a href="security-overview.html">Security Overview</a></li>
+            <li><a href="responsible-disclosure.html">Responsible Disclosure</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-col-title">Legal &amp; Trust</div>
+          <ul class="footer-links-list">
+            <li><a href="privacy-policy.html">Privacy Policy (DPDP 2023)</a></li>
+            <li><a href="terms-of-service.html">Terms of Service</a></li>
+            <li><a href="cookie-policy.html">Cookie Policy</a></li>
+            <li><a href="wellness-disclaimer.html">Wellness Disclaimer</a></li>
+            <li><a href="security-disclosure.html">Security &amp; Disclosure</a></li>
+            <li><a href="accessibility.html">Accessibility (WCAG 2.2)</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom-bar">
+        <div class="footer-legal-note">
+          <strong>Privacy &amp; Regulatory Notice:</strong> CrossTech Solutions is an Indian enterprise umbrella brand.
+          Digital operations and data stewardship comply with the Digital Personal Data Protection Act (DPDP), 2023.
+          Conscious Living products provide self-reflection &amp; habit tracking tools and do not substitute for medical
+          therapy or diagnosis.
+        </div>
+        <div class="footer-copyright">
+          &copy; 2026 CrossTech Solutions. All rights reserved.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
