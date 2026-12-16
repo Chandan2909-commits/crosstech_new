@@ -1205,6 +1205,11 @@ button {
     min-height: 100dvh;
   }
 
+  .ambient-leak-orb {
+    animation: none !important;
+    will-change: auto;
+  }
+
   .hero-top-spacer {
     height: 60px;
   }
