@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Careers — CrossTech Solutions</title>
+  <meta name="description" content="Join CrossTech Solutions. Open roles in web development, AI engineering, automation, design, and more. Apply directly — no recruiters, no gatekeeping.">
+  <meta name="theme-color" content="#FFFFFF">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/images/favicon-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="shortcut icon" href="favicon.ico">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+
+  <style>
+    /* ── Careers-specific overrides ── */
+    .careers-form-section {
+      padding: clamp(48px, 6vw, 88px) 0 clamp(32px, 4vw, 56px);
+    }
+
+    .careers-form-wrapper {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .careers-form-header {
+      margin-bottom: clamp(28px, 3vw, 40px);
+    }
+
+    .careers-form-header h2 {
+      font-family: var(--font-display);
+      font-size: clamp(1.6rem, 3vw, 2.4rem);
+      font-weight: 700;
+      color: var(--text-black);
+      margin-bottom: 10px;
+    }
+
+    .careers-form-header p {
+      color: var(--text-mid);
+      font-size: clamp(0.95rem, 1.2vw, 1.08rem);
+      line-height: 1.65;
+      max-width: 600px;
+    }
+
+    .careers-form-card {
+      background: #fff;
+      border: 1px solid #e8e8ed;
+      border-radius: 20px;
+      padding: clamp(28px, 4vw, 52px);
+      box-shadow: 0 4px 32px rgba(0,0,0,0.05);
+    }
+
+    .careers-form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .careers-form-grid .form-group.full-width {
+      grid-column: 1 / -1;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .form-label {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text-black);
+      letter-spacing: 0.01em;
+    }
+
+    .form-label .req {
+      color: #e0335a;
+      margin-left: 2px;
+    }
+
+    .form-input,
+    .form-select,
+    .form-textarea {
+      width: 100%;
+      padding: 13px 16px;
+      border: 1.5px solid #e0e0e8;
+      border-radius: 10px;
+      font-size: 0.95rem;
+      font-family: var(--font-body);
+      color: var(--text-black);
+      background: #fafafa;
+      transition: border-color 0.18s, background 0.18s;
+      box-sizing: border-box;
+    }
+
+    .form-input:focus,
+    .form-select:focus,
+    .form-textarea:focus {
+      outline: none;
+      border-color: #1a1a2e;
+      background: #fff;
+    }
+
+    .form-textarea {
+      resize: vertical;
+      min-height: 110px;
+    }
+
+    .form-select {
+      appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23666' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 14px center;
+      padding-right: 38px;
+      cursor: pointer;
+    }
+
+    .form-hint {
+      font-size: 0.78rem;
+      color: var(--text-mid);
+      margin-top: 2px;
+    }
+
+    .careers-form-submit {
+      margin-top: 28px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .careers-submit-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 15px 36px;
+      background: var(--text-black);
+      color: #fff;
+      border: none;
+      border-radius: 50px;
+      font-family: var(--font-display);
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      cursor: pointer;
+      transition: background 0.18s, transform 0.14s;
+    }
+
+    .careers-submit-btn:hover {
+      background: #2d2d4e;
+      transform: translateY(-1px);
+    }
+
+    .careers-submit-note {
+      font-size: 0.82rem;
+      color: var(--text-mid);
+    }
+
+
+    /* Why CrossTech section */
+    .careers-why-section {
+      padding: clamp(48px, 6vw, 80px) 0;
+      background: var(--surface-off);
+    }
+
+    .careers-why-inner {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .careers-why-inner h2 {
+      font-family: var(--font-display);
+      font-size: clamp(1.5rem, 2.8vw, 2.2rem);
+      font-weight: 700;
+      color: var(--text-black);
+      margin-bottom: 10px;
+    }
+
+    .careers-why-inner > p {
+      color: var(--text-mid);
+      font-size: clamp(0.95rem, 1.2vw, 1.06rem);
+      line-height: 1.7;
+      margin-bottom: 36px;
+    }
+
+    .why-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 20px;
+    }
+
+    .why-card {
+      background: #fff;
+      border: 1px solid #e8e8ed;
+      border-radius: 16px;
+      padding: 24px 26px;
+    }
+
+    .why-card-img {
+      width: 100%;
+      height: 160px;
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 16px;
+    }
+
+    .why-card-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+
+    .why-card:hover .why-card-img img {
+      transform: scale(1.04);
+    }
+
+    .why-card h4 {
+      font-family: var(--font-display);
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text-black);
+      margin-bottom: 8px;
+    }
+
+    .why-card p {
+      font-size: 0.88rem;
+      color: var(--text-mid);
+      line-height: 1.6;
+      margin: 0;
+    }
+
+    /* Process steps */
+    .process-steps {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      margin-top: 28px;
+    }
+
+    .process-step {
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+      padding: 20px 0;
+      border-bottom: 1px solid #f0f0f4;
+    }
+
+    .process-step:last-child {
+      border-bottom: none;
+    }
+
+    .process-step-num {
+      flex-shrink: 0;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--text-black);
+      color: #fff;
+      font-family: var(--font-display);
+      font-size: 0.85rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 2px;
+    }
+
+    .process-step-text h4 {
+      font-family: var(--font-display);
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--text-black);
+      margin-bottom: 4px;
+    }
+
+    .process-step-text p {
+      font-size: 0.87rem;
+      color: var(--text-mid);
+      line-height: 1.6;
+      margin: 0;
+    }
+
+    @media (max-width: 600px) {
+      .careers-form-grid {
+        grid-template-columns: 1fr;
+      }
+      .careers-form-grid .form-group.full-width {
+        grid-column: 1;
+      }
+    }
+
+    .careers-form-msg {
+      margin-top: 20px;
+      padding: 16px 20px;
+      border-radius: 10px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      line-height: 1.5;
+    }
+    .careers-form-msg.success {
+      background: #f0faf4;
+      border: 1.5px solid #22c55e;
+      color: #166534;
+    }
+    .careers-form-msg.error {
+      background: #fff5f5;
+      border: 1.5px solid #f87171;
+      color: #991b1b;
+    }
+    .careers-submit-btn:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+      transform: none;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="index.html#home" class="nuvue-logo-title" aria-label="CrossTech Solutions Home">
+        <img src="./assets/images/logo_crosstech_mark.png" alt="CrossTech" class="header-brand-mark">
+        <span>CROSSTECH</span>
+      </a>
+
+      <nav class="nuvue-nav-capsule" role="navigation" aria-label="Main Navigation">
+        <a href="index.html#applications-showcase" class="nuvue-nav-item">UPLY</a>
+        <a href="index.html#conscious-showcase" class="nuvue-nav-item">CONSCIOUS</a>
+        <a href="index.html#purpose" class="nuvue-nav-item">PURPOSE</a>
+        <a href="careers.html" class="nuvue-nav-item">CAREERS</a>
+        <a href="index.html#contact" class="nuvue-nav-item">CONTACT</a>
+      </nav>
+
+      <button type="button" class="mobile-menu-btn" aria-label="Toggle Navigation Menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M3 12h18M3 6h18M3 18h18" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="mainContent">
+
+    <!-- Hero -->
+    <section class="hero-section subpage-hero" aria-labelledby="careersHeroTitle">
+      <div class="hero-top-spacer" aria-hidden="true"></div>
+      <div class="hero-ambient-mesh" aria-hidden="true">
+        <div class="ambient-leak-orb orb-epicenter"></div>
+        <div class="ambient-leak-orb orb-blue-stream-left"></div>
+        <div class="ambient-leak-orb orb-peach-stream-left"></div>
+        <div class="ambient-leak-orb orb-blue-canopy"></div>
+        <div class="ambient-leak-orb orb-peach-drift-bottom"></div>
+        <div class="ambient-leak-orb orb-lavender-aura"></div>
+        <div class="ambient-leak-orb orb-apricot-glow"></div>
+        <div class="ambient-leak-orb orb-cyan-mist"></div>
+      </div>
+      <div class="subpage-hero-inner">
+        <div class="subpage-hero-content">
+          <span class="subpage-hero-kicker">Company &bull; Careers</span>
+          <h1 id="careersHeroTitle" class="subpage-hero-title">Work that <span class="serif-flourish">ships.</span></h1>
+          <p class="subpage-hero-lead">We build real products used by real people — business software that runs operations and wellness tools that fit into daily life. If you want your work to matter from day one, apply below.</p>
+          <div class="subpage-hero-meta">
+            <span class="subpage-meta-pill">Engineering</span>
+            <span class="subpage-meta-pill">AI &amp; Automation</span>
+            <span class="subpage-meta-pill">Creative</span>
+            <span class="subpage-meta-pill">Growth</span>
+            <span class="subpage-meta-pill">India · Remote-Friendly</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── APPLICATION FORM ── -->
+    <section class="careers-form-section" aria-labelledby="careersFormTitle">
+      <div class="container">
+        <div class="careers-form-wrapper">
+
+          <div class="careers-form-header">
+            <h2 id="careersFormTitle">Apply to CrossTech</h2>
+            <p>Fill in the form and we'll review your application directly — no recruiters, no portals. We respond to every application that makes it past the initial review.</p>
+          </div>
+
+          <!-- The Form -->
+          <div class="careers-form-card">
+            <form id="careersApplicationForm" novalidate>
+              <!-- Honeypot -->
+              <input type="text" name="user_website_field" style="display:none;" tabindex="-1" autocomplete="off">
+
+              <div class="careers-form-grid">
+
+                <div class="form-group">
+                  <label for="careerFirstName" class="form-label">First Name <span class="req">*</span></label>
+                  <input type="text" id="careerFirstName" name="first_name" class="form-input" placeholder="Ravi" required autocomplete="given-name">
+                </div>
+
+                <div class="form-group">
+                  <label for="careerLastName" class="form-label">Last Name <span class="req">*</span></label>
+                  <input type="text" id="careerLastName" name="last_name" class="form-input" placeholder="Sharma" required autocomplete="family-name">
+                </div>
+
+                <div class="form-group">
+                  <label for="careerEmail" class="form-label">Email Address <span class="req">*</span></label>
+                  <input type="email" id="careerEmail" name="email" class="form-input" placeholder="you@example.com" required autocomplete="email">
+                </div>
+
+                <div class="form-group">
+                  <label for="careerPhone" class="form-label">Phone Number</label>
+                  <input type="tel" id="careerPhone" name="phone" class="form-input" placeholder="+91 98765 43210" autocomplete="tel">
+                </div>
+
+                <div class="form-group full-width">
+                  <label for="careerRole" class="form-label">Role Applying For <span class="req">*</span></label>
+                  <select id="careerRole" name="role" class="form-select" required>
+                    <option value="" disabled selected>Select a role…</option>
+                    <optgroup label="Engineering">
+                      <option value="Web Developer">Web Developer</option>
+                      <option value="Software Automation Engineer">Software Automation Engineer</option>
+                      <option value="Mobile / PWA Engineer">Mobile / PWA Engineer</option>
+                    </optgroup>
+                    <optgroup label="AI &amp; Automation">
+                      <option value="Agentic AI Workflow Developer">Agentic AI Workflow Developer</option>
+                      <option value="AI Integration Engineer">AI Integration Engineer</option>
+                    </optgroup>
+                    <optgroup label="Creative">
+                      <option value="Video Editor">Video Editor</option>
+                      <option value="UI / UX Designer">UI / UX Designer</option>
+                    </optgroup>
+                    <optgroup label="Growth">
+                      <option value="SEO &amp; Content Strategist">SEO &amp; Content Strategist</option>
+                      <option value="Digital Marketing Specialist">Digital Marketing Specialist</option>
+                    </optgroup>
+                    <optgroup label="Product">
+                      <option value="Product Manager">Product Manager</option>
+                    </optgroup>
+                    <option value="Other / General Application">Other / General Application</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="careerExperience" class="form-label">Years of Experience <span class="req">*</span></label>
+                  <select id="careerExperience" name="experience" class="form-select" required>
+                    <option value="" disabled selected>Select…</option>
+                    <option value="0-1">0 – 1 year (Fresher / Intern)</option>
+                    <option value="1-3">1 – 3 years</option>
+                    <option value="3-6">3 – 6 years</option>
+                    <option value="6+">6+ years</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="careerAvailability" class="form-label">Availability</label>
+                  <select id="careerAvailability" name="availability" class="form-select">
+                    <option value="" disabled selected>Select…</option>
+                    <option value="Immediate">Immediate</option>
+                    <option value="2 weeks">2 weeks notice</option>
+                    <option value="1 month">1 month notice</option>
+                    <option value="2 months">2 months notice</option>
+                    <option value="Other">Other</option>
+                  </select>
+                </div>
+
+                <div class="form-group full-width">
+                  <label for="careerPortfolio" class="form-label">Portfolio / GitHub / LinkedIn URL</label>
+                  <input type="url" id="careerPortfolio" name="portfolio_url" class="form-input" placeholder="https://github.com/yourhandle">
+                  <span class="form-hint">Link to your most relevant work — portfolio site, GitHub profile, or LinkedIn.</span>
+                </div>
+
+                <div class="form-group full-width">
+                  <label for="careerNote" class="form-label">Why CrossTech? <span class="req">*</span></label>
+                  <textarea id="careerNote" name="note" class="form-textarea" rows="4" placeholder="3–5 sentences. Tell us what draws you to CrossTech and what you'd bring to this role. Skip the generic cover letter." required></textarea>
+                  <span class="form-hint">Be specific. Generic answers get skipped.</span>
+                </div>
+
+                <div class="form-group full-width">
+                  <label for="careerResumeLink" class="form-label">CV / Resume Link <span class="req">*</span></label>
+                  <input type="url" id="careerResumeLink" name="resume_url" class="form-input" placeholder="Google Drive, Dropbox, or any public link" required>
+                  <span class="form-hint">Share a publicly accessible link to your CV. We don't accept email attachments through this form.</span>
+                </div>
+
+              </div>
+
+              <div class="careers-form-submit">
+                <button type="submit" class="careers-submit-btn" id="careersSubmitBtn">
+                  <span>Submit Application</span>
+                  <span>&rarr;</span>
+                </button>
+                <span class="careers-submit-note">We review every application personally and respond within 5 business days.</span>
+              </div>
+
+              <div id="careersFormMsg" class="careers-form-msg" aria-live="polite" hidden></div>
+
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── WHY CROSSTECH ── -->
+    <section class="careers-why-section" aria-labelledby="whyCareersTitle">
+      <div class="container">
+        <div class="careers-why-inner">
+
+          <h2 id="whyCareersTitle">Why CrossTech Solutions</h2>
+          <p>We're not a startup chasing hype or a corporation buried in process. CrossTech builds and operates two distinct product worlds — Uply for businesses and Conscious Living for individuals — which means the problems here are genuinely varied and the work stays interesting.</p>
+
+          <div class="why-cards">
+            <div class="why-card">
+              <div class="why-card-img">
+                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&q=80&auto=format&fit=crop" alt="Team collaborating around a laptop" loading="lazy">
+              </div>
+              <h4>Your work ships</h4>
+              <p>Small team means no approval layers. Features you build reach real users fast. You'll see the impact of your work directly.</p>
+            </div>
+            <div class="why-card">
+              <div class="why-card-img">
+                <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600&q=80&auto=format&fit=crop" alt="Developers working across multiple screens" loading="lazy">
+              </div>
+              <h4>Two product worlds</h4>
+              <p>Enterprise operational tools one day, a local-first mindfulness app the next. The breadth is deliberate — it keeps the craft sharp.</p>
+            </div>
+            <div class="why-card">
+              <div class="why-card-img">
+                <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=600&q=80&auto=format&fit=crop" alt="Secure server infrastructure" loading="lazy">
+              </div>
+              <h4>Privacy by default</h4>
+              <p>We build local-first where it makes sense, encrypt by default, and don't monetize user data. These are technical decisions, not marketing copy.</p>
+            </div>
+            <div class="why-card">
+              <div class="why-card-img">
+                <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=600&q=80&auto=format&fit=crop" alt="Small team meeting in an open workspace" loading="lazy">
+              </div>
+              <h4>Direct collaboration</h4>
+              <p>You work with the people making product decisions, not through layers of project management. The best idea wins regardless of title.</p>
+            </div>
+            <div class="why-card">
+              <div class="why-card-img">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=80&auto=format&fit=crop" alt="Person looking ahead with confidence" loading="lazy">
+              </div>
+              <h4>Room to grow</h4>
+              <p>As CrossTech scales its products, the people who built them early grow with it. We promote from within and expand scope with demonstrated trust.</p>
+            </div>
+            <div class="why-card">
+              <div class="why-card-img">
+                <img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=600&q=80&auto=format&fit=crop" alt="India cityscape at dusk" loading="lazy">
+              </div>
+              <h4>India-rooted, remote-friendly</h4>
+              <p>We're an Indian team. Most roles are remote-friendly with async-first collaboration. We don't believe office hours equal productivity.</p>
+            </div>
+          </div>
+
+          <!-- Hiring Process -->
+          <h2 style="margin-top: clamp(48px, 5vw, 72px); margin-bottom: 8px;">Our Hiring Process</h2>
+          <p>Short, transparent, and respectful of your time. No drawn-out loops.</p>
+
+          <div class="process-steps">
+            <div class="process-step">
+              <div class="process-step-num">1</div>
+              <div class="process-step-text">
+                <h4>Application Review</h4>
+                <p>We read every application personally. Clear communication and genuine interest in the role matter more than a polished CV template.</p>
+              </div>
+            </div>
+            <div class="process-step">
+              <div class="process-step-num">2</div>
+              <div class="process-step-text">
+                <h4>Introductory Call — 30 min</h4>
+                <p>A direct conversation with someone from the team. We want to understand how you think and confirm the role is actually the right fit for you.</p>
+              </div>
+            </div>
+            <div class="process-step">
+              <div class="process-step-num">3</div>
+              <div class="process-step-text">
+                <h4>Focused Task</h4>
+                <p>A scoped, relevant task — a real engineering problem, a design brief, or a written case. We compensate for tasks that run beyond two hours.</p>
+              </div>
+            </div>
+            <div class="process-step">
+              <div class="process-step-num">4</div>
+              <div class="process-step-text">
+                <h4>Final Conversation</h4>
+                <p>Meet one or two more people from the team. Ask hard questions about what we've built, what's broken, and where we're going.</p>
+              </div>
+            </div>
+            <div class="process-step">
+              <div class="process-step-num">5</div>
+              <div class="process-step-text">
+                <h4>Decision within 5 business days</h4>
+                <p>We give clear, direct feedback to every candidate who reaches Step 3 or beyond — regardless of outcome.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="subpage-body-section" style="padding-top: 0;">
+      <div class="container doc-page-wrapper">
+        <div class="subpage-cta-banner">
+          <div>
+            <h3>Not sure which role fits?</h3>
+            <p>Send a general application to <strong>careers@crosstechsolutions.in</strong> — we keep strong profiles on file.</p>
+          </div>
+          <a href="mailto:careers@crosstechsolutions.in" class="cta-btn-primary">
+            <span>Email Us Directly</span>
+            <span>&rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-top-grid">
+
+        <div class="footer-col footer-col-brand">
+          <div class="footer-brand-title">
+            <img src="./assets/images/logo_crosstech_mark.png" alt="CrossTech" class="footer-brand-mark">
+            <span>CrossTech Solutions</span>
+          </div>
+          <p class="footer-brand-copy">
+            Building useful technology across business operations and everyday intentional living.
+          </p>
+          <div class="footer-social-links">
+            <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-icon-btn" aria-label="LinkedIn">
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+              </svg>
+            </a>
+            <a href="https://x.com" target="_blank" rel="noopener" class="social-icon-btn" aria-label="Twitter/X">
+              <svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+              </svg>
+            </a>
+            <a href="https://github.com" target="_blank" rel="noopener" class="social-icon-btn" aria-label="GitHub">
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-col-title">Uply</div>
+          <ul class="footer-links-list">
+            <li><a href="https://empos1.vercel.app/index.html" target="_blank" rel="noopener">UplyHRMS ↗</a></li>
+            <li><a href="https://cros-three.vercel.app/" target="_blank" rel="noopener">UplyPOS ↗</a></li>
+            <li><a href="https://uplycrmapp.crosstechsolutions.in/" target="_blank" rel="noopener">UplyCRM ↗</a></li>
+            <li><a href="index.html#showcase-uplyconnect">UplyConnect</a></li>
+            <li><a href="https://constructionos-xi.vercel.app/signup" target="_blank" rel="noopener">UplyConstruct ↗</a></li>
+            <li><a href="https://collaboration-os.vercel.app/" target="_blank" rel="noopener">UplyTeams ↗</a></li>
+            <li><a href="index.html#contact">Synergy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-col-title">Conscious Living</div>
+          <ul class="footer-links-list">
+            <li><a href="https://mindspace.crosstechsolutions.in/" target="_blank" rel="noopener">Mind Space ↗</a></li>
+            <li><a href="https://honeytrack.crosstechsolutions.in/" target="_blank" rel="noopener">HoneyTrack ↗</a></li>
+            <li><a href="index.html#contact">Mivo</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-col-title">Company</div>
+          <ul class="footer-links-list">
+            <li><a href="index.html#bifurcation">Our Businesses</a></li>
+            <li><a href="index.html#purpose">Our Vision</a></li>
+            <li><a href="index.html#purpose">Core Approach</a></li>
+            <li><a href="careers.html">Careers</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-col-title">Resources</div>
+          <ul class="footer-links-list">
+            <li><a href="articles-insights.html">Articles &amp; Insights</a></li>
+            <li><a href="ecosystem-overview.html">Ecosystem Overview</a></li>
+            <li><a href="security-overview.html">Security Overview</a></li>
+            <li><a href="responsible-disclosure.html">Responsible Disclosure</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-col-title">Legal &amp; Trust</div>
+          <ul class="footer-links-list">
+            <li><a href="privacy-policy.html">Privacy Policy (DPDP 2023)</a></li>
+            <li><a href="terms-of-service.html">Terms of Service</a></li>
+            <li><a href="cookie-policy.html">Cookie Policy</a></li>
+            <li><a href="wellness-disclaimer.html">Wellness Disclaimer</a></li>
+            <li><a href="security-disclosure.html">Security &amp; Disclosure</a></li>
+            <li><a href="accessibility.html">Accessibility (WCAG 2.2)</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom-bar">
+        <div class="footer-legal-note">
+          <strong>Privacy &amp; Regulatory Notice:</strong> CrossTech Solutions is an Indian enterprise umbrella brand.
+          Digital operations and data stewardship comply with the Digital Personal Data Protection Act (DPDP), 2023.
+          Conscious Living products provide self-reflection &amp; habit tracking tools and do not substitute for medical
+          therapy or diagnosis.
+        </div>
+        <div class="footer-copyright">
+          &copy; 2026 CrossTech Solutions. All rights reserved.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+  <script>
+    // ── Careers Application Form Handler ──
+    // Replace the placeholder URL below with your deployed Apps Script Web App URL
+    var APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwTivyPs5IPH51sVY2XKNWeDBEVy9zyCOMNZZSx2rwaYBQy2foSir2uon2SjZo_42GLeg/exec';
+
+    document.getElementById('careersApplicationForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      var form    = this;
+      var btn     = document.getElementById('careersSubmitBtn');
+      var msgBox  = document.getElementById('careersFormMsg');
+
+      // Honeypot check
+      if (form.user_website_field.value) return;
+
+      // Basic client-side validation
+      var required = ['first_name', 'last_name', 'email', 'role', 'experience', 'note', 'resume_url'];
+      for (var i = 0; i < required.length; i++) {
+        if (!form[required[i]].value.trim()) {
+          showMsg(msgBox, 'error', 'Please fill in all required fields before submitting.');
+          form[required[i]].focus();
+          return;
+        }
+      }
+
+      // Loading state
+      btn.disabled = true;
+      btn.querySelector('span').textContent = 'Submitting…';
+
+      var payload = {
+        first_name:    form.first_name.value.trim(),
+        last_name:     form.last_name.value.trim(),
+        email:         form.email.value.trim(),
+        phone:         form.phone.value.trim(),
+        role:          form.role.value,
+        experience:    form.experience.value,
+        availability:  form.availability.value,
+        portfolio_url: form.portfolio_url.value.trim(),
+        note:          form.note.value.trim(),
+        resume_url:    form.resume_url.value.trim(),
+        submitted_at:  new Date().toISOString()
+      };
+
+      // Google Apps Script doesn't support CORS preflight.
+      // Sending as URLSearchParams with no-cors avoids the OPTIONS request.
+      var formData = new URLSearchParams();
+      Object.keys(payload).forEach(function(k) {
+        formData.append(k, payload[k]);
+      });
+
+      fetch(APPS_SCRIPT_URL, {
+        method: 'POST',
+        mode:   'no-cors',
+        body:   formData
+      })
+      .then(function() {
+        // no-cors returns an opaque response — we can't read it,
+        // so we optimistically show success (the script will have run).
+        showMsg(msgBox, 'success', 'Application received. We will review it and get back to you within 5 business days.');
+        form.reset();
+      })
+      .catch(function() {
+        showMsg(msgBox, 'error', 'Something went wrong. Please email your application directly to careers@crosstechsolutions.in');
+      })
+      .finally(function() {
+        btn.disabled = false;
+        btn.querySelector('span').textContent = 'Submit Application';
+      });
+    });
+
+    function showMsg(box, type, text) {
+      box.className  = 'careers-form-msg ' + type;
+      box.textContent = text;
+      box.hidden     = false;
+      box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+  </script>
+</body>
+
+</html>

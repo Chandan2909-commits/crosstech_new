@@ -42,6 +42,7 @@ const PRODUCTS_DATA = [
   {
     id: 'uplycrm',
     name: 'UplyCRM',
+    logo: './assets/images/logos/uplycrm-logo.jpeg',
     branch: 'applications',
     branchName: 'Uply',
     branchColor: 'blue',
@@ -58,6 +59,7 @@ const PRODUCTS_DATA = [
   {
     id: 'uplyconnect',
     name: 'UplyConnect',
+    logo: './assets/images/logos/uplyconnect-logo.png',
     branch: 'applications',
     branchName: 'Uply',
     branchColor: 'blue',

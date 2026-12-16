@@ -1760,12 +1760,17 @@ button {
 }
 
 .mm-pill-logo {
-  height: clamp(26px, 3.2vw, 42px);
+  height: clamp(32px, 4vw, 52px);
   width: auto;
-  max-width: clamp(95px, 12vw, 155px);
+  max-width: clamp(110px, 14vw, 180px);
   object-fit: contain;
   display: block;
   mix-blend-mode: multiply;
+}
+
+[data-node="uplyconnect"] .mm-pill-logo {
+  height: clamp(52px, 6.5vw, 84px);
+  max-width: clamp(160px, 20vw, 260px);
 }
 
 .mm-pill-icon-lockup {
@@ -1982,12 +1987,16 @@ button {
 }
 
 .heading-product-logo {
-  height: clamp(50px, 5vw, 72px);
+  height: clamp(68px, 6.5vw, 96px);
   width: auto;
   max-width: 100%;
   object-fit: contain;
   display: block;
   mix-blend-mode: multiply;
+}
+
+.heading-product-logo--uplyconnect {
+  height: clamp(120px, 12vw, 180px);
 }
 
 .heading-product-icon {
@@ -3589,4 +3598,46 @@ button {
 .subpage-cta-banner p {
   font-size: 0.95rem;
   color: var(--text-secondary);
+}
+
+/* ==========================================================================
+   J — Showcase section tweaks
+   ========================================================================== */
+.branch-badge-row {
+  margin-bottom: 16px;
+}
+
+.j-product-name {
+  font-family: var(--font-display);
+  font-size: clamp(2.8rem, 6vw, 5rem);
+  font-weight: 900;
+  letter-spacing: -0.04em;
+  color: var(--text-black);
+  line-height: 1;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.heading-product-logo--j {
+  height: clamp(130px, 15vw, 200px);
+  max-width: none;
+}
+
+.j-logo-frame {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  box-shadow: none;
+  border: none;
+  border-radius: 0;
+  aspect-ratio: unset;
+  overflow: visible;
+}
+
+.j-logo-frame img {
+  width: 100%;
+  max-width: 480px;
+  height: auto;
+  object-fit: contain;
 }

@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>J — Join the Waitlist · CrossTech Solutions</title>
+  <meta name="description" content="Join the waitlist for J, the personal AI assistant from Conscious Living by CrossTech Solutions. Get early access when we launch.">
+  <meta name="theme-color" content="#FFFFFF">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/images/favicon-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="shortcut icon" href="favicon.ico">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+
+  <style>
+    .careers-form-section {
+      padding: clamp(48px, 6vw, 88px) 0 clamp(32px, 4vw, 56px);
+    }
+    .careers-form-wrapper {
+      max-width: 640px;
+      margin: 0 auto;
+    }
+    .careers-form-header {
+      margin-bottom: clamp(28px, 3vw, 40px);
+    }
+    .careers-form-header h2 {
+      font-family: var(--font-display);
+      font-size: clamp(1.6rem, 3vw, 2.4rem);
+      font-weight: 700;
+      color: var(--text-black);
+      margin-bottom: 10px;
+    }
+    .careers-form-header p {
+      color: var(--text-mid);
+      font-size: clamp(0.95rem, 1.2vw, 1.08rem);
+      line-height: 1.65;
+    }
+    .careers-form-card {
+      background: #fff;
+      border: 1px solid #e8e8ed;
+      border-radius: 20px;
+      padding: clamp(28px, 4vw, 52px);
+      box-shadow: 0 4px 32px rgba(0,0,0,0.05);
+    }
+    .careers-form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    .careers-form-grid .form-group.full-width {
+      grid-column: 1 / -1;
+    }
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+    .form-label {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text-black);
+      letter-spacing: 0.01em;
+    }
+    .form-label .req {
+      color: #e0335a;
+      margin-left: 2px;
+    }
+    .form-input,
+    .form-textarea {
+      width: 100%;
+      padding: 13px 16px;
+      border: 1.5px solid #e0e0e8;
+      border-radius: 10px;
+      font-size: 0.95rem;
+      font-family: var(--font-body);
+      color: var(--text-black);
+      background: #fafafa;
+      transition: border-color 0.18s, background 0.18s;
+      box-sizing: border-box;
+    }
+    .form-input:focus,
+    .form-textarea:focus {
+      outline: none;
+      border-color: #1a1a2e;
+      background: #fff;
+    }
+    .form-textarea {
+      resize: vertical;
+      min-height: 100px;
+    }
+    .form-hint {
+      font-size: 0.78rem;
+      color: var(--text-mid);
+      margin-top: 2px;
+    }
+    .careers-form-submit {
+      margin-top: 28px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .careers-submit-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 15px 36px;
+      background: var(--text-black);
+      color: #fff;
+      border: none;
+      border-radius: 50px;
+      font-family: var(--font-display);
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      cursor: pointer;
+      transition: background 0.18s, transform 0.14s;
+    }
+    .careers-submit-btn:hover {
+      background: #2d2d4e;
+      transform: translateY(-1px);
+    }
+    .careers-submit-btn:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+      transform: none;
+    }
+    .careers-submit-note {
+      font-size: 0.82rem;
+      color: var(--text-mid);
+    }
+
+    /* Thank you overlay */
+    .thankyou-overlay {
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: clamp(48px, 6vw, 80px) 24px;
+    }
+    .thankyou-overlay.visible {
+      display: flex;
+    }
+    .thankyou-mark {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: #f0faf4;
+      border: 2px solid #22c55e;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 24px;
+    }
+    .thankyou-mark svg {
+      stroke: #22c55e;
+    }
+    .thankyou-overlay h2 {
+      font-family: var(--font-display);
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      font-weight: 700;
+      color: var(--text-black);
+      margin-bottom: 12px;
+    }
+    .thankyou-overlay p {
+      color: var(--text-mid);
+      font-size: 1rem;
+      line-height: 1.65;
+      max-width: 420px;
+      margin-bottom: 32px;
+    }
+    .thankyou-redirect-note {
+      font-size: 0.82rem;
+      color: var(--text-mid);
+      margin-top: 12px;
+    }
+
+    @media (max-width: 600px) {
+      .careers-form-grid {
+        grid-template-columns: 1fr;
+      }
+      .careers-form-grid .form-group.full-width {
+        grid-column: 1;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="index.html#home" class="nuvue-logo-title" aria-label="CrossTech Solutions Home">
+        <img src="./assets/images/logo_crosstech_mark.png" alt="CrossTech" class="header-brand-mark">
+        <span>CROSSTECH</span>
+      </a>
+
+      <nav class="nuvue-nav-capsule" role="navigation" aria-label="Main Navigation">
+        <a href="index.html#applications-showcase" class="nuvue-nav-item">UPLY</a>
+        <a href="index.html#conscious-showcase" class="nuvue-nav-item">CONSCIOUS</a>
+        <a href="index.html#purpose" class="nuvue-nav-item">PURPOSE</a>
+        <a href="careers.html" class="nuvue-nav-item">CAREERS</a>
+        <a href="index.html#contact" class="nuvue-nav-item">CONTACT</a>
+      </nav>
+
+      <button type="button" class="mobile-menu-btn" aria-label="Toggle Navigation Menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M3 12h18M3 6h18M3 18h18" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="mainContent">
+
+    <!-- Hero -->
+    <section class="hero-section subpage-hero" aria-labelledby="jWaitlistHeroTitle">
+      <div class="hero-top-spacer" aria-hidden="true"></div>
+      <div class="hero-ambient-mesh" aria-hidden="true">
+        <div class="ambient-leak-orb orb-epicenter"></div>
+        <div class="ambient-leak-orb orb-blue-stream-left"></div>
+        <div class="ambient-leak-orb orb-peach-stream-left"></div>
+        <div class="ambient-leak-orb orb-blue-canopy"></div>
+        <div class="ambient-leak-orb orb-peach-drift-bottom"></div>
+        <div class="ambient-leak-orb orb-lavender-aura"></div>
+        <div class="ambient-leak-orb orb-apricot-glow"></div>
+        <div class="ambient-leak-orb orb-cyan-mist"></div>
+      </div>
+      <div class="subpage-hero-inner">
+        <div class="subpage-hero-content">
+          <span class="subpage-hero-kicker">Conscious Living &bull; Coming Soon</span>
+          <h1 id="jWaitlistHeroTitle" class="subpage-hero-title">
+            <img src="./assets/images/logos/j-logo.png" alt="J" style="height: clamp(120px, 16vw, 200px); width: auto; vertical-align: middle; margin-right: 12px; mix-blend-mode: multiply;" loading="eager">
+            <span class="serif-flourish">Your personal AI assistant.</span>
+          </h1>
+          <p class="subpage-hero-lead">Call J like a person. It understands what you need and acts directly on your computer — scheduling, emails, files, applications. And when something needs your attention, J calls you back.</p>
+          <div class="subpage-hero-meta">
+            <span class="subpage-meta-pill">Voice-First</span>
+            <span class="subpage-meta-pill">Full Computer Control</span>
+            <span class="subpage-meta-pill">Proactive Calls</span>
+            <span class="subpage-meta-pill">Conscious Living</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Form section -->
+    <section class="careers-form-section">
+      <div class="container">
+        <div class="careers-form-wrapper">
+
+          <div class="careers-form-header">
+            <h2>Join the Waitlist</h2>
+            <p>J is in development. Leave your details and we'll reach out personally when early access opens.</p>
+          </div>
+
+          <div class="careers-form-card">
+
+            <!-- Form -->
+            <form id="jWaitlistForm" novalidate>
+              <input type="text" name="user_website_field" style="display:none;" tabindex="-1" autocomplete="off">
+
+              <div class="careers-form-grid">
+
+                <div class="form-group">
+                  <label for="jFullName" class="form-label">Full Name <span class="req">*</span></label>
+                  <input type="text" id="jFullName" name="full_name" class="form-input" placeholder="Your name" required autocomplete="name">
+                </div>
+
+                <div class="form-group">
+                  <label for="jEmail" class="form-label">Email Address <span class="req">*</span></label>
+                  <input type="email" id="jEmail" name="email" class="form-input" placeholder="you@example.com" required autocomplete="email">
+                </div>
+
+                <div class="form-group">
+                  <label for="jPhone" class="form-label">Phone Number</label>
+                  <input type="tel" id="jPhone" name="phone" class="form-input" placeholder="+91 98765 43210" autocomplete="tel">
+                </div>
+
+                <div class="form-group">
+                  <label for="jOccupation" class="form-label">Occupation</label>
+                  <input type="text" id="jOccupation" name="occupation" class="form-input" placeholder="e.g. Founder, Designer, Student">
+                </div>
+
+                <div class="form-group full-width">
+                  <label for="jUseCase" class="form-label">What would you use J for?</label>
+                  <textarea id="jUseCase" name="use_case" class="form-textarea" rows="3" placeholder="e.g. Managing my calendar, drafting emails, researching topics while I work…"></textarea>
+                  <span class="form-hint">Helps us understand how to build J for people like you.</span>
+                </div>
+
+              </div>
+
+              <div class="careers-form-submit">
+                <button type="submit" class="careers-submit-btn" id="jSubmitBtn">
+                  <span>Request Early Access</span>
+                  <span>&rarr;</span>
+                </button>
+                <span class="careers-submit-note">No spam. We'll only reach out when early access is ready.</span>
+              </div>
+
+            </form>
+
+            <!-- Thank you state (hidden until submit) -->
+            <div class="thankyou-overlay" id="jThankYou" aria-live="polite">
+              <div class="thankyou-mark">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M5 13l4 4L19 7"/>
+                </svg>
+              </div>
+              <h2>You're on the list.</h2>
+              <p>We've received your details. When early access for J opens, you'll hear from us directly.</p>
+              <a href="index.html" class="cta-btn-primary">
+                <span>Back to CrossTech</span>
+                <span>&rarr;</span>
+              </a>
+              <p class="thankyou-redirect-note">Redirecting you in <span id="jCountdown">5</span> seconds…</p>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-top-grid">
+
+        <div class="footer-col footer-col-brand">
+          <div class="footer-brand-title">
+            <img src="./assets/images/logo_crosstech_mark.png" alt="CrossTech" class="footer-brand-mark">
+            <span>CrossTech Solutions</span>
+          </div>
+          <p class="footer-brand-copy">
+            Building useful technology across business operations and everyday intentional living.
+          </p>
+          <div class="footer-social-links">
+            <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-icon-btn" aria-label="LinkedIn">
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+            </a>
+            <a href="https://x.com" target="_blank" rel="noopener" class="social-icon-btn" aria-label="Twitter/X">
+              <svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a href="https://github.com" target="_blank" rel="noopener" class="social-icon-btn" aria-label="GitHub">
+              <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-col-title">Uply</div>
+          <ul class="footer-links-list">
+            <li><a href="https://empos1.vercel.app/index.html" target="_blank" rel="noopener">UplyHRMS ↗</a></li>
+            <li><a href="https://cros-three.vercel.app/" target="_blank" rel="noopener">UplyPOS ↗</a></li>
+            <li><a href="https://uplycrmapp.crosstechsolutions.in/" target="_blank" rel="noopener">UplyCRM ↗</a></li>
+            <li><a href="index.html#showcase-uplyconnect">UplyConnect</a></li>
+            <li><a href="https://constructionos-xi.vercel.app/signup" target="_blank" rel="noopener">UplyConstruct ↗</a></li>
+            <li><a href="https://collaboration-os.vercel.app/" target="_blank" rel="noopener">UplyTeams ↗</a></li>
+            <li><a href="index.html#contact">Synergy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-col-title">Conscious Living</div>
+          <ul class="footer-links-list">
+            <li><a href="https://mindspace.crosstechsolutions.in/" target="_blank" rel="noopener">Mind Space ↗</a></li>
+            <li><a href="https://honeytrack.crosstechsolutions.in/" target="_blank" rel="noopener">HoneyTrack ↗</a></li>
+            <li><a href="index.html#showcase-j">J</a></li>
+            <li><a href="index.html#contact">Mivo</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-col-title">Company</div>
+          <ul class="footer-links-list">
+            <li><a href="index.html#bifurcation">Our Businesses</a></li>
+            <li><a href="index.html#purpose">Our Vision</a></li>
+            <li><a href="index.html#purpose">Core Approach</a></li>
+            <li><a href="careers.html">Careers</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-col-title">Resources</div>
+          <ul class="footer-links-list">
+            <li><a href="articles-insights.html">Articles &amp; Insights</a></li>
+            <li><a href="ecosystem-overview.html">Ecosystem Overview</a></li>
+            <li><a href="security-overview.html">Security Overview</a></li>
+            <li><a href="responsible-disclosure.html">Responsible Disclosure</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <div class="footer-col-title">Legal &amp; Trust</div>
+          <ul class="footer-links-list">
+            <li><a href="privacy-policy.html">Privacy Policy (DPDP 2023)</a></li>
+            <li><a href="terms-of-service.html">Terms of Service</a></li>
+            <li><a href="cookie-policy.html">Cookie Policy</a></li>
+            <li><a href="wellness-disclaimer.html">Wellness Disclaimer</a></li>
+            <li><a href="security-disclosure.html">Security &amp; Disclosure</a></li>
+            <li><a href="accessibility.html">Accessibility (WCAG 2.2)</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom-bar">
+        <div class="footer-legal-note">
+          <strong>Privacy &amp; Regulatory Notice:</strong> CrossTech Solutions is an Indian enterprise umbrella brand.
+          Digital operations and data stewardship comply with the Digital Personal Data Protection Act (DPDP), 2023.
+          Conscious Living products provide self-reflection &amp; habit tracking tools and do not substitute for medical
+          therapy or diagnosis.
+        </div>
+        <div class="footer-copyright">
+          &copy; 2026 CrossTech Solutions. All rights reserved.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+  <script>
+    var J_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwTivyPs5IPH51sVY2XKNWeDBEVy9zyCOMNZZSx2rwaYBQy2foSir2uon2SjZo_42GLeg/exec';
+
+    document.getElementById('jWaitlistForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      var form   = this;
+      var btn    = document.getElementById('jSubmitBtn');
+
+      if (form.user_website_field.value) return;
+
+      if (!form.full_name.value.trim() || !form.email.value.trim()) {
+        alert('Please enter your name and email address.');
+        return;
+      }
+
+      btn.disabled = true;
+      btn.querySelector('span').textContent = 'Submitting…';
+
+      var formData = new URLSearchParams();
+      formData.append('source',      'J Waitlist');
+      formData.append('full_name',   form.full_name.value.trim());
+      formData.append('email',       form.email.value.trim());
+      formData.append('phone',       form.phone.value.trim());
+      formData.append('occupation',  form.occupation.value.trim());
+      formData.append('use_case',    form.use_case.value.trim());
+      formData.append('submitted_at', new Date().toISOString());
+
+      fetch(J_SCRIPT_URL, { method: 'POST', mode: 'no-cors', body: formData })
+        .then(function() {
+          // Hide form, show thank you
+          form.style.display = 'none';
+          var thankYou = document.getElementById('jThankYou');
+          thankYou.classList.add('visible');
+
+          // Countdown + redirect
+          var seconds = 5;
+          var counter = document.getElementById('jCountdown');
+          var interval = setInterval(function() {
+            seconds--;
+            counter.textContent = seconds;
+            if (seconds <= 0) {
+              clearInterval(interval);
+              window.location.href = 'index.html';
+            }
+          }, 1000);
+        })
+        .catch(function() {
+          btn.disabled = false;
+          btn.querySelector('span').textContent = 'Request Early Access';
+          alert('Something went wrong. Please try again or email us at contact@crosstechsolutions.in');
+        });
+    });
+  </script>
+
+</body>
+</html>
