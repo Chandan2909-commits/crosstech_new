@@ -158,6 +158,23 @@ const PRODUCTS_DATA = [
     badge: 'Habit Companion'
   },
   {
+    id: 'j',
+    name: 'J',
+    icon: './assets/images/logos/j-logo.png',
+    branch: 'conscious',
+    branchName: 'Conscious Living',
+    branchColor: 'pink',
+    tagline: 'Your personal AI assistant — reachable by call, in control of your computer.',
+    oneLiner: 'Call J like a person. It understands what you need and acts directly on your computer.',
+    problem: 'Navigating dozens of apps, tabs, and tools to get a single task done fragments attention and wastes time every day.',
+    solution: 'J is an AI agent you call by voice. It operates your computer directly — scheduling, drafting, researching, managing files — and calls you back when it needs a decision or when a task is done.',
+    capabilities: ['Voice-First Interface', 'Full Computer Control', 'Proactive Callbacks', 'Task Automation', 'Always Available'],
+    status: 'In Development',
+    isLive: false,
+    url: 'j-waitlist.html',
+    badge: 'Coming Soon'
+  },
+  {
     id: 'mivo',
     name: 'Mivo',
     branch: 'conscious',
@@ -306,12 +323,12 @@ const MINDMAP_CONFIGS = {
     theme: 'pink',
     rootLabel: 'Conscious Living',
     width: 1200,
-    height: 400,
-    root: { x: 600, y: 200 },
+    height: 520,
+    root: { x: 600, y: 260 },
     nodes: [
-      { id: 'mindspace', side: 'left', px: 350, py: 200, jx: 220, ex: 180, tx: 22, caps: ['Whisper Dictation', 'Local-First AES', 'Mood Synthesis'] },
-      { id: 'honeytrack', side: 'right', px: 850, py: 112, jx: 980, ex: 1020, tx: 1178, caps: ['Streak Freezes', '365-Day Visual Grid', 'AI Reflection Letters'] },
-      { id: 'mivo', side: 'right', px: 850, py: 288, jx: 980, ex: 1020, tx: 1178, caps: ['Mindful Routines', 'Digital Pause Cues', 'Sensory Calm'] }
+      { id: 'mindspace',  side: 'left',  px: 350, py: 260, jx: 220, ex: 180, tx: 22,   caps: ['Whisper Dictation', 'Local-First AES', 'Mood Synthesis'] },
+      { id: 'honeytrack', side: 'right', px: 850, py: 90,  jx: 980, ex: 1020, tx: 1178, caps: ['Streak Freezes', '365-Day Visual Grid', 'AI Reflection Letters'] },
+      { id: 'j',          side: 'right', px: 850, py: 260, jx: 980, ex: 1020, tx: 1178, caps: ['Voice-First', 'Full Computer Control', 'Proactive Callbacks'] }
     ]
   }
 };
@@ -814,7 +831,10 @@ function initContactForm() {
   const form = document.getElementById('contactEnquiryForm');
   if (!form) return;
 
-  form.addEventListener('submit', (e) => {
+  const APPS_SCRIPT_URL =
+    'https://script.google.com/macros/s/AKfycbwTivyPs5IPH51sVY2XKNWeDBEVy9zyCOMNZZSx2rwaYBQy2foSir2uon2SjZo_42GLeg/exec';
+
+  form.addEventListener('submit', async (e) => {
     e.preventDefault();
 
     // Anti-spam Honeypot verification (brain.md Sec 22)
@@ -824,12 +844,46 @@ function initContactForm() {
       return;
     }
 
-    const name = form.querySelector('#contactName')?.value;
-    const email = form.querySelector('#contactEmail')?.value;
-    const purpose = form.querySelector('#contactPurpose')?.value;
+    const name = form.querySelector('#contactName')?.value?.trim() || '';
+    const email = form.querySelector('#contactEmail')?.value?.trim() || '';
+    const company = form.querySelector('#contactCompany')?.value?.trim() || '';
+    const purpose = form.querySelector('#contactPurpose')?.value?.trim() || '';
+    const message = form.querySelector('#contactMessage')?.value?.trim() || '';
 
-    showToast(`Thank you, ${name}! Your ${purpose} inquiry has been transmitted.`);
-    form.reset();
+    const submitBtn = form.querySelector('button[type="submit"]');
+    const originalBtnText = submitBtn ? submitBtn.textContent : '';
+    if (submitBtn) {
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Sending...';
+    }
+
+    try {
+      const payload = new URLSearchParams({
+        source: 'Contact',
+        full_name: name,
+        email,
+        company,
+        purpose,
+        message
+      });
+
+      await fetch(APPS_SCRIPT_URL, {
+        method: 'POST',
+        mode: 'no-cors',
+        body: payload
+      });
+
+      showToast(`Thank you, ${name}! Your ${purpose} inquiry has been transmitted.`);
+      form.reset();
+    } catch (err) {
+      console.error('Contact form submission failed:', err);
+      showToast('Something went wrong. Please try again or email contact@crosstechsolutions.in.');
+    } finally {
+      if (submitBtn) {
+        submitBtn.disabled = false;
+        submitBtn.textContent = originalBtnText;
+      }
+    }
   });
 }
 
